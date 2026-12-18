@@ -221,6 +221,7 @@ if filtered.empty:
     st.info("There are no rows for these filters. Try widening the date range or country selection.")
     st.stop()
 
+filtered["sales_inr"] = filtered["sales"] * GBP_TO_INR
 sales_total = filtered["sales"].sum()
 invoice_count = filtered["invoice"].nunique()
 customer_count = filtered["customer_id"].nunique()
@@ -313,15 +314,15 @@ with sales_tab:
 with products_tab:
     product_sales = (
         filtered.groupby("product", as_index=False)
-        .agg(sales=("sales", "sum"), units=("quantity", "sum"))
+         .agg(sales_inr=("sales_inr", "sum"), units=("quantity", "sum"))
     )
     left, right = st.columns(2)
     with left:
         st.subheader("Products by sales")
-        top_sales = product_sales.nlargest(10, "sales").sort_values("sales")
+        top_sales = product_sales.nlargest(10, "sales_inr").sort_values("sales_inr")
         show_chart(px.bar(
-            top_sales, x="sales", y="product", orientation="h",
-            labels={"sales": "Sales (£)", "product": ""},
+            top_sales, x="sales_inr", y="product", orientation="h",
+            labels={"sales_inr": "Sales (₹)", "product": ""},
         ))
     with right:
         st.subheader("Products by units sold")
@@ -340,7 +341,7 @@ with customers_tab:
         rfm = customer_rows.groupby("customer_id").agg(
             last_order=("invoice_date", "max"),
             orders=("invoice", "nunique"),
-            sales=("sales", "sum"),
+            sales=("sales_inr", "sum"),
         ).reset_index()
         rfm["days_since_order"] = (snapshot_date - rfm["last_order"]).dt.days
 
@@ -359,7 +360,7 @@ with customers_tab:
 
         segment_summary = (
             rfm.groupby("segment", as_index=False)
-            .agg(customers=("customer_id", "count"), sales=("sales", "sum"))
+            .agg(customers=("customer_id", "count"), sales_inr=("sales", "sum"))
             .sort_values("customers", ascending=False)
         )
         st.subheader("Customer groups")
