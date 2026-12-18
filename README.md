@@ -19,7 +19,7 @@ I built it as a practical way to work through a business dataset: clean the reco
 The dashboard supports two data sources:
 
 1. **UCI Online Retail** — the original UK historical transaction dataset.
-2. **Global Superstore** — a separate community-published dataset filtered to India, United States and United Kingdom.
+2. **Global Superstore** — a separate community-published global retail dataset, including all countries available in the source file.
 
 - 541,909 transaction-line records in the published dataset
 - Historical records dated 1 December 2010 to 9 December 2011
