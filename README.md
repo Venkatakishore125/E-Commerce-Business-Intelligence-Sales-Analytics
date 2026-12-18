@@ -1,42 +1,65 @@
 # E-Commerce Business Intelligence – Sales Analytics
 
-An interactive **Streamlit** dashboard built with Python, Pandas and Plotly using a published real-world transaction dataset.
+This project is a small sales analysis dashboard built with Python. It uses transaction records from the UCI Online Retail dataset to explore sales over time, product performance, country-level sales and repeat customer activity.
 
-## Data source (not synthetic)
-This project loads the **Online Retail** dataset directly from the UCI Machine Learning Repository using `ucimlrepo` (dataset ID: 352).
+I built it as a practical way to work through a business dataset: clean the records, calculate a few useful measures, and make the results easy to explore.
 
-- 541,909 transaction-line records
-- Historical transactions from 1 December 2010 to 9 December 2011
-- UK-based non-store online retailer
-- Includes invoice, product, quantity, invoice date, unit price, customer ID and country
-- Currency: GBP (£)
-- License: Creative Commons Attribution 4.0 (CC BY 4.0)
+## What the dashboard covers
 
-**Important:** These are historical third-party research records, not live transactions from your own business and not a current customer database. Customer IDs are dataset identifiers, not names or contact details.
+- Sales, invoice count, customer count and units sold
+- Filters for invoice date, country and returns
+- Monthly sales trend
+- Countries with the highest recorded sales
+- Products ranked by sales and quantity
+- A simple RFM-style customer grouping
+- A table of filtered transaction lines with CSV export
 
-Citation: Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
+## Dataset
 
-## Dashboard features
-- Net sales, invoice count, identified customer count and units sold
-- Date, country and returns/cancellations filters
-- Monthly sales trends
-- Sales by country and top products
-- RFM-style customer segmentation
-- Transaction table and filtered CSV export
+The dashboard uses the **Online Retail** dataset from the UCI Machine Learning Repository.
 
-## Run locally
+- 541,909 transaction-line records in the published dataset
+- Historical records dated 1 December 2010 to 9 December 2011
+- Includes invoice number, product code, description, quantity, invoice date, unit price, customer ID and country
+- Values are in British pounds (GBP)
+- Licensed under **CC BY 4.0**
+
+This is real historical transaction data published for research and learning. It is not live data, and it does not belong to a business operated by me. Customer IDs are dataset identifiers; the file does not provide customer names or contact details.
+
+**Dataset citation:** Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
+
+## Run it locally
+
+Use Python 3.10 or newer.
+
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app downloads the dataset from UCI on first load and caches it for 24 hours. Internet access is required.
+The app retrieves the dataset from UCI when it starts and caches it for 24 hours. An internet connection is required for the initial load and whenever the cache expires.
 
-## Deploy on Streamlit Community Cloud
-- Repository: `Venkatakishore125/E-Commerce-Business-Intelligence-Sales-Analytics`
-- Branch: `main`
-- Main file: `app.py`
-- Dependencies are listed in `requirements.txt`
+## Deploy with Streamlit Community Cloud
 
-## Data handling
-The dashboard excludes cancellations/returns by default. Enable the sidebar option to include them. Sales are calculated as quantity × unit price; values are in GBP, not INR. Customer metrics exclude rows with missing CustomerID.
+1. Open Streamlit Community Cloud and sign in.
+2. Choose **New app**.
+3. Select this repository and the `main` branch.
+4. Set the main file path to `app.py`.
+5. Deploy.
+
+## Notes on the calculations
+
+- Sales are calculated as `Quantity × UnitPrice`.
+- Returns and cancellations are excluded by default. Use the sidebar option to include them.
+- Customer counts and customer grouping use records with a CustomerID.
+- The customer grouping is a simple RFM-style analysis, not a predictive model.
+- Results change when the date, country or returns filters change.
+
+## Project structure
+
+```text
+.
+├── app.py
+├── requirements.txt
+└── README.md
+```
