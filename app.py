@@ -22,6 +22,16 @@ def load_data():
     def normalize(name):
         return "".join(ch.lower() for ch in str(name) if ch.isalnum())
 
+    # ucimlrepo may omit ID-role fields from .features. If the original
+    # dataframe is unavailable or incomplete, load UCI's original Excel file.
+    normalized_columns = {normalize(column) for column in raw.columns}
+    if not {"invoiceno", "stockcode"}.issubset(normalized_columns):
+        source_url = (
+            "https://archive.ics.uci.edu/ml/machine-learning-databases/"
+            "00352/Online%20Retail.xlsx"
+        )
+        raw = pd.read_excel(source_url, engine="openpyxl")
+
     aliases = {
         "invoiceno": "order_id", "invoice": "order_id", "invoicenumber": "order_id",
         "stockcode": "product_id", "productcode": "product_id", "itemcode": "product_id",
