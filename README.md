@@ -16,15 +16,19 @@ I built it as a practical way to work through a business dataset: clean the reco
 
 ## Dataset
 
-The dashboard uses the **Online Retail** dataset from the UCI Machine Learning Repository.
+The dashboard supports two data sources:
+
+1. **UCI Online Retail** — the original UK historical transaction dataset.
+2. **Global Superstore** — a separate community-published dataset filtered to India, United States and United Kingdom.
 
 - 541,909 transaction-line records in the published dataset
 - Historical records dated 1 December 2010 to 9 December 2011
 - Includes invoice number, product code, description, quantity, invoice date, unit price, customer ID and country
-- The source values are in British pounds (GBP). Dashboard sales figures are converted to INR using an indicative GBP/INR rate (₹118.05456 per £1, reference 18 Dec 2026); this is a display conversion, not the retailer's original accounting currency.
+- UCI source values are in British pounds (GBP); Global Superstore source values are in US dollars (USD). The dashboard converts both to INR for display using indicative rates (GBP ₹118.05456 and USD ₹92.30, reference 18 Dec 2026). These are display conversions, not the datasets' original accounting currencies.
+- Global Superstore data is loaded from the community-hosted [Global Superstore dataset repository](https://github.com/abhiverma9756/Global_Superstore_dataset). It is a historical sample, not live business data.
 - Licensed under **CC BY 4.0**
 
-This is real historical transaction data published for research and learning. It is not live data, and it does not belong to a business operated by me. Customer IDs are dataset identifiers; the file does not provide customer names or contact details.
+Both sources contain historical sample transactions for learning and analysis. They are not live data and do not belong to a business operated by me. Customer identifiers are dataset IDs, not contact details.
 
 **Dataset citation:** Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
 
@@ -37,7 +41,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app retrieves the dataset from UCI when it starts and caches it for 24 hours. An internet connection is required for the initial load and whenever the cache expires.
+The app retrieves the selected dataset from UCI or the community-hosted Global Superstore CSV and caches it for 24 hours. An internet connection is required for the initial load and whenever the cache expires.
 
 ## Deploy with Streamlit Community Cloud
 
