@@ -21,7 +21,7 @@ The dashboard uses the **Online Retail** dataset from the UCI Machine Learning R
 - 541,909 transaction-line records in the published dataset
 - Historical records dated 1 December 2010 to 9 December 2011
 - Includes invoice number, product code, description, quantity, invoice date, unit price, customer ID and country
-- Values are in British pounds (GBP)
+- The source values are in British pounds (GBP). Dashboard sales figures are converted to INR using an indicative GBP/INR rate (₹118.05456 per £1, reference 18 Dec 2026); this is a display conversion, not the retailer's original accounting currency.
 - Licensed under **CC BY 4.0**
 
 This is real historical transaction data published for research and learning. It is not live data, and it does not belong to a business operated by me. Customer IDs are dataset identifiers; the file does not provide customer names or contact details.
