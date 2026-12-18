@@ -10,19 +10,42 @@ st.caption("Analysis of published, historical online retail transactions | UCI O
 @st.cache_data(ttl=86400, show_spinner="Loading the published UCI transaction dataset...")
 def load_data():
     dataset = fetch_ucirepo(id=352)
-    raw = dataset.data.features.copy()
-    raw.columns = [str(c).strip() for c in raw.columns]
-    df = raw.rename(columns={
-        "InvoiceNo": "order_id",
-        "StockCode": "product_id",
-        "Description": "product",
-        "Quantity": "quantity",
-        "InvoiceDate": "order_date",
-        "UnitPrice": "unit_price",
-        "CustomerID": "customer_id",
-        "Country": "country",
-    })
+    # Use the original dataframe: UCI marks InvoiceNo and StockCode as ID
+    # variables, so they may be omitted from data.features by ucimlrepo.
+    original = getattr(dataset.data, "original", None)
+    if original is not None and not original.empty:
+        raw = original.copy()
+    else:
+        raw = dataset.data.features.copy()
+
+    # Normalize column names to handle case, spaces and punctuation differences.
+    def normalize(name):
+        return "".join(ch.lower() for ch in str(name) if ch.isalnum())
+
+    aliases = {
+        "invoiceno": "order_id", "invoice": "order_id", "invoicenumber": "order_id",
+        "stockcode": "product_id", "productcode": "product_id", "itemcode": "product_id",
+        "description": "product", "product": "product",
+        "quantity": "quantity", "invoicedate": "order_date", "date": "order_date",
+        "unitprice": "unit_price", "price": "unit_price",
+        "customerid": "customer_id", "country": "country",
+    }
+    rename_map = {}
+    for column in raw.columns:
+        key = normalize(column)
+        if key in aliases:
+            rename_map[column] = aliases[key]
+    df = raw.rename(columns=rename_map)
+
     required = ["order_id", "product_id", "product", "quantity", "order_date", "unit_price", "country"]
+    missing = [column for column in required if column not in df.columns]
+    if missing:
+        raise ValueError(
+            "The UCI loader did not return required transaction columns: "
+            + ", ".join(missing)
+            + ". Available columns: " + ", ".join(map(str, raw.columns))
+            + ". The app needs the original dataset, including InvoiceNo and StockCode."
+        )
     df = df.dropna(subset=required).copy()
     df["order_id"] = df["order_id"].astype(str).str.strip()
     df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
