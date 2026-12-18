@@ -103,6 +103,7 @@ def show_chart(figure) -> None:
         title_font=dict(size=16, color="#17233b"),
         margin=dict(l=12, r=12, t=24, b=12),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
+        colorway=["#6558d9", "#c8f169", "#263a5b", "#f0a35e", "#6bb7ad"],
     )
     figure.update_xaxes(showgrid=True, gridcolor="#edf0f5", zeroline=False)
     figure.update_yaxes(showgrid=False, zeroline=False)
@@ -113,51 +114,41 @@ st.markdown(
     """
     <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
-
-    :root { --ink: #17233b; --muted: #778198; --accent: #d5ff62; --violet: #6657e8; }
-    html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
-    .stApp { background: #f5f6fa; color: var(--ink); }
-    [data-testid="stHeader"] { background: rgba(245,246,250,.88); }
-    [data-testid="stSidebar"] { background: #17233b; }
-    [data-testid="stSidebar"] * { color: #f4f6fc !important; }
-    [data-testid="stSidebar"] [data-baseweb="select"] div { color: #17233b !important; }
-    [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p { color: #c2c9d8 !important; }
-    .block-container { padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1440px; }
-    .hero {
-        background: linear-gradient(118deg, #17233b 0%, #29375a 72%, #5147a9 100%);
-        padding: 30px 34px; border-radius: 22px; color: white;
-        margin: 0 0 24px 0; position: relative; overflow: hidden;
-        box-shadow: 0 14px 34px rgba(25,35,62,.13);
-    }
-    .hero:after {
-        content: ''; position: absolute; width: 230px; height: 230px;
-        border: 1px solid rgba(213,255,98,.25); border-radius: 50%;
-        right: 7%; top: -115px; box-shadow: 0 0 0 28px rgba(213,255,98,.035), 0 0 0 58px rgba(213,255,98,.025);
-    }
-    .eyebrow { color: #d5ff62; text-transform: uppercase; letter-spacing: 2px;
-        font-size: 11px; font-weight: 700; margin-bottom: 10px; }
-    .hero h1 { font-family: 'Manrope', sans-serif; color: #fff; font-size: clamp(27px, 3vw, 38px);
-        font-weight: 800; margin: 0 0 8px 0; letter-spacing: -1.2px; }
-    .hero p { color: #cbd2e1; margin: 0; font-size: 14px; max-width: 650px; }
-    div[data-testid="stMetric"] {
-        background: white; border: 1px solid #e9ecf3; padding: 18px 20px;
-        border-radius: 16px; box-shadow: 0 5px 18px rgba(28,39,68,.035);
-    }
-    div[data-testid="stMetricLabel"] { color: #7c8498; font-size: 12px; font-weight: 600; }
-    div[data-testid="stMetricValue"] { color: #17233b; font-family: 'Manrope', sans-serif; font-weight: 800; }
-    div[data-testid="stTabs"] button { font-weight: 700; color: #778198; }
-    div[data-testid="stTabs"] button[aria-selected="true"] { color: #5147c8; border-bottom-color: #6657e8; }
-    div[data-testid="stPlotlyChart"], div[data-testid="stDataFrame"] {
-        background: white; border: 1px solid #e9ecf3; border-radius: 16px;
-        padding: 10px; box-shadow: 0 5px 18px rgba(28,39,68,.035);
-    }
-    h2, h3 { font-family: 'Manrope', sans-serif !important; color: #17233b !important; letter-spacing: -.3px; }
-    .stButton button, .stDownloadButton button {
-        background: #17233b; color: white; border: 0; border-radius: 10px; font-weight: 700;
-    }
-    .stButton button:hover, .stDownloadButton button:hover { background: #5147c8; color: white; border: 0; }
-    [data-testid="stCaptionContainer"] { color: #8790a3; }
-    hr { border-color: #e7eaf1; }
+    :root { --navy:#101a2c; --ink:#1b2940; --muted:#77849a; --paper:#f3f5f9; --line:#e6eaf1; --lime:#c8f169; --violet:#6558d9; }
+    html, body, [class*="css"] { font-family:'DM Sans',sans-serif; }
+    .stApp { background:var(--paper); color:var(--ink); }
+    [data-testid="stHeader"] { background:rgba(243,245,249,.92); }
+    .block-container { max-width:1500px; padding:1.7rem 2.5rem 3rem; }
+    [data-testid="stSidebar"] { background:var(--navy); border-right:1px solid #25324a; }
+    [data-testid="stSidebar"] * { color:#eef2fa !important; }
+    [data-testid="stSidebar"] [data-baseweb="select"] div { color:#18243a !important; }
+    [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p { color:#aebbd0 !important; font-size:12px; }
+    [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color:#fff !important; }
+    .brandline { display:flex; align-items:center; gap:10px; margin:0 0 18px; color:#738099; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
+    .brandmark { display:inline-flex; width:30px; height:30px; border-radius:9px; align-items:center; justify-content:center; background:var(--lime); color:#17233b; font-weight:900; font-size:16px; }
+    .hero { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; padding:30px 34px; border-radius:20px; color:#fff; background:radial-gradient(circle at 85% 10%,rgba(101,88,217,.45),transparent 27%),linear-gradient(120deg,#101a2c,#1d2c49 72%,#29365c); box-shadow:0 16px 38px rgba(16,26,44,.12); margin-bottom:22px; position:relative; overflow:hidden; }
+    .hero:after { content:''; position:absolute; width:250px; height:250px; border:1px solid rgba(200,241,105,.22); border-radius:50%; right:11%; top:-155px; box-shadow:0 0 0 30px rgba(200,241,105,.035),0 0 0 62px rgba(200,241,105,.025); }
+    .hero-kicker { color:var(--lime); font-size:10px; font-weight:700; letter-spacing:2.2px; text-transform:uppercase; margin-bottom:10px; }
+    .hero h1 { color:#fff; font:800 clamp(28px,3vw,40px)/1.12 'Manrope',sans-serif; letter-spacing:-1.3px; margin:0 0 9px; }
+    .hero p { color:#c1cad9; font-size:13px; max-width:650px; margin:0; }
+    .hero-side { position:relative; z-index:1; min-width:155px; text-align:right; }
+    .hero-side strong { display:block; color:var(--lime); font:800 23px 'Manrope',sans-serif; }
+    .hero-side span { color:#aebbd0; font-size:10px; letter-spacing:1px; text-transform:uppercase; }
+    .section-label { color:#8792a5; font-size:10px; font-weight:700; letter-spacing:1.7px; text-transform:uppercase; margin:8px 0 12px; }
+    div[data-testid="stMetric"] { background:#fff; border:1px solid var(--line); border-radius:15px; padding:17px 19px; box-shadow:0 5px 18px rgba(22,34,57,.035); min-height:105px; }
+    div[data-testid="stMetricLabel"] { color:#7d899c; font-size:11px; font-weight:700; }
+    div[data-testid="stMetricValue"] { color:var(--navy); font:800 clamp(21px,2vw,28px) 'Manrope',sans-serif; }
+    div[data-testid="stTabs"] { margin-top:12px; }
+    div[data-testid="stTabs"] button { font-weight:700; color:#7c879a; padding:12px 18px; }
+    div[data-testid="stTabs"] button[aria-selected="true"] { color:#5145c5; border-bottom:3px solid #6558d9; }
+    div[data-testid="stPlotlyChart"], div[data-testid="stDataFrame"] { background:#fff; border:1px solid var(--line); border-radius:16px; padding:10px; box-shadow:0 5px 18px rgba(22,34,57,.035); }
+    h2,h3 { color:var(--ink) !important; font-family:'Manrope',sans-serif !important; letter-spacing:-.4px; }
+    [data-testid="stExpander"] { background:#fff; border:1px solid var(--line); border-radius:15px; }
+    .stButton button,.stDownloadButton button { background:var(--navy); color:#fff; border:0; border-radius:9px; font-weight:700; padding:.55rem 1rem; }
+    .stButton button:hover,.stDownloadButton button:hover { background:var(--violet); color:#fff; border:0; }
+    [data-testid="stCaptionContainer"] { color:#8a95a7; font-size:11px; }
+    hr { border-color:var(--line); }
+    @media(max-width:800px) { .block-container{padding:1rem 1rem 2rem;} .hero{padding:23px;}.hero-side{display:none;} }
     </style>
     """,
     unsafe_allow_html=True,
@@ -165,15 +156,20 @@ st.markdown(
 
 st.markdown(
     """
+    <div class="brandline"><span class="brandmark">N</span> NORTHSTAR / COMMERCE INTELLIGENCE</div>
     <section class="hero">
-      <div class="eyebrow">Retail intelligence · 2010—2011 dataset</div>
-      <h1>Know what’s selling.<br>See where growth comes from.</h1>
-      <p>Explore order patterns, product performance and customer activity in one place.
-      Adjust the filters to make the numbers tell a more useful story.</p>
+      <div>
+        <div class="hero-kicker">Executive analytics workspace</div>
+        <h1>Retail performance,<br>made clear.</h1>
+        <p>Track revenue, understand product demand and uncover customer behaviour
+        across the historical Online Retail dataset.</p>
+      </div>
+      <div class="hero-side"><strong>2010—2011</strong><span>Dataset period · UCI</span></div>
     </section>
     """,
     unsafe_allow_html=True,
 )
+
 
 try:
     transactions = load_transactions()
@@ -228,6 +224,7 @@ customer_count = filtered["customer_id"].nunique()
 units_sold = filtered["quantity"].sum()
 average_order = sales_total / invoice_count if invoice_count else 0
 
+st.markdown('<div class="section-label">Performance snapshot</div>', unsafe_allow_html=True)
 metric_cols = st.columns(4)
 metric_cols[0].metric("Sales", money(sales_total))
 metric_cols[1].metric("Invoices", f"{invoice_count:,}")
@@ -239,7 +236,7 @@ st.caption(
     "The original dataset is denominated in GBP; INR values are for display."
 )
 
-st.divider()
+st.markdown('<div class="section-label">Explore the numbers</div>', unsafe_allow_html=True)
 
 monthly_sales = (
     filtered.assign(month=filtered["invoice_date"].dt.to_period("M").dt.to_timestamp())
@@ -253,7 +250,7 @@ country_sales = (
 country_sales["sales_inr"] = country_sales["sales"] * GBP_TO_INR
 
 sales_tab, products_tab, customers_tab, records_tab = st.tabs(
-    ["Sales", "Products", "Customers", "Transactions"]
+    ["01  Overview", "02  Product mix", "03  Customer intelligence", "04  Raw transactions"]
 )
 
 with st.expander("Recruiter view · Business performance brief", expanded=True):
@@ -294,7 +291,7 @@ with st.expander("Recruiter view · Business performance brief", expanded=True):
 with sales_tab:
     left, right = st.columns(2)
     with left:
-        st.subheader("Sales over time")
+        st.subheader("Revenue trend")
         chart = px.line(
             monthly_sales, x="month", y="sales_inr", markers=True,
             labels={"month": "Month", "sales_inr": "Sales (₹)"},
@@ -302,7 +299,7 @@ with sales_tab:
         chart.update_layout(margin=dict(l=10, r=10, t=20, b=10))
         show_chart(chart)
     with right:
-        st.subheader("Top countries")
+        st.subheader("Markets by revenue")
         chart = px.bar(
             country_sales, x="sales_inr", y="country", orientation="h",
             labels={"sales_inr": "Sales (₹)", "country": ""},
@@ -318,14 +315,14 @@ with products_tab:
     )
     left, right = st.columns(2)
     with left:
-        st.subheader("Products by sales")
+        st.subheader("Revenue leaders")
         top_sales = product_sales.nlargest(10, "sales_inr").sort_values("sales_inr")
         show_chart(px.bar(
             top_sales, x="sales_inr", y="product", orientation="h",
             labels={"sales_inr": "Sales (₹)", "product": ""},
         ))
     with right:
-        st.subheader("Products by units sold")
+        st.subheader("Demand by quantity")
         top_units = product_sales.nlargest(10, "units").sort_values("units")
         show_chart(px.bar(
             top_units, x="units", y="product", orientation="h",
@@ -363,7 +360,7 @@ with customers_tab:
             .agg(customers=("customer_id", "count"), sales_inr=("sales", "sum"))
             .sort_values("customers", ascending=False)
         )
-        st.subheader("Customer groups")
+        st.subheader("Customer segments")
         st.caption(
             "A simple RFM-style view based on how recently customers ordered, "
             "how often they ordered and their recorded spend."
