@@ -142,9 +142,8 @@ def load_global_superstore() -> pd.DataFrame:
         subset=["invoice_date", "invoice", "customer_id", "product",
                 "quantity", "sales", "country"]
     )
-    data = data[data["country"].isin(
-        ["India", "United States", "United Kingdom"]
-    )].copy()
+    # Keep every country in the Global Superstore source dataset.
+    data = data.copy()
     data["unit_price"] = data["sales"].div(data["quantity"].replace(0, pd.NA))
     data["is_return"] = False
     data["stock_code"] = data.get("Product.ID", data["product"]).astype(str)
@@ -238,7 +237,7 @@ st.markdown(
         historical retail transactions with interactive market-level analysis.</p>
         <div class="hero-pill"><span class="hero-dot"></span> HISTORICAL DATA · INTERACTIVE ANALYSIS</div>
       </div>
-      <div class="hero-side"><strong>3 MARKETS</strong><span>India · USA · UK</span></div>
+      <div class="hero-side"><strong>GLOBAL</strong><span>All available countries</span></div>
     </section>
     """,
     unsafe_allow_html=True,
@@ -248,8 +247,8 @@ st.markdown(
 with st.sidebar:
     dataset_choice = st.selectbox(
         "Data source",
-        ["UCI Online Retail · UK", "Global Superstore · India / USA / UK"],
-        help="Switch between the original UK retail dataset and a separate three-market dataset."
+        ["UCI Online Retail · UK", "Global Superstore · All countries"],
+        help="Switch between the original UK retail dataset and the global dataset covering all available countries."
     )
 
 try:
