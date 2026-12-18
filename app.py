@@ -1,81 +1,133 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
-from pathlib import Path
+from ucimlrepo import fetch_ucirepo
 
-st.set_page_config(page_title="E-Commerce Sales Intelligence", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Online Retail Business Intelligence", page_icon="📊", layout="wide")
 st.title("📊 E-Commerce Business Intelligence")
-st.caption("Interactive sales analytics dashboard | Sample dataset for demonstration")
+st.caption("Analysis of published, historical online retail transactions | UCI Online Retail dataset")
 
-DATA_PATH = Path(__file__).parent / "data" / "ecommerce_sales.csv"
-
-@st.cache_data
+@st.cache_data(ttl=86400, show_spinner="Loading the published UCI transaction dataset...")
 def load_data():
-    df = pd.read_csv(DATA_PATH, parse_dates=["order_date"])
-    df["sales_amount"] = pd.to_numeric(df["sales_amount"], errors="coerce")
-    return df.dropna(subset=["order_date", "sales_amount"])
+    dataset = fetch_ucirepo(id=352)
+    raw = dataset.data.features.copy()
+    raw.columns = [str(c).strip() for c in raw.columns]
+    df = raw.rename(columns={
+        "InvoiceNo": "order_id",
+        "StockCode": "product_id",
+        "Description": "product",
+        "Quantity": "quantity",
+        "InvoiceDate": "order_date",
+        "UnitPrice": "unit_price",
+        "CustomerID": "customer_id",
+        "Country": "country",
+    })
+    required = ["order_id", "product_id", "product", "quantity", "order_date", "unit_price", "country"]
+    df = df.dropna(subset=required).copy()
+    df["order_id"] = df["order_id"].astype(str).str.strip()
+    df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
+    df["quantity"] = pd.to_numeric(df["quantity"], errors="coerce")
+    df["unit_price"] = pd.to_numeric(df["unit_price"], errors="coerce")
+    df = df.dropna(subset=["order_date", "quantity", "unit_price"])
+    df["customer_id"] = df["customer_id"].astype("Int64").astype("string")
+    df["country"] = df["country"].astype(str)
+    df["product"] = df["product"].astype(str).str.strip()
+    df["is_cancellation"] = df["order_id"].str.upper().str.startswith("C") | (df["quantity"] < 0)
+    df["line_revenue"] = df["quantity"] * df["unit_price"]
+    return df
 
-df = load_data()
-st.sidebar.header("Dashboard Filters")
-min_date, max_date = df["order_date"].min().date(), df["order_date"].max().date()
-date_range = st.sidebar.date_input("Order date range", value=(min_date, max_date), min_value=min_date, max_value=max_date)
-categories = st.sidebar.multiselect("Category", sorted(df["category"].unique()), default=sorted(df["category"].unique()))
-states = st.sidebar.multiselect("State", sorted(df["state"].unique()), default=sorted(df["state"].unique()))
-payments = st.sidebar.multiselect("Payment method", sorted(df["payment_method"].unique()), default=sorted(df["payment_method"].unique()))
-
-filtered = df.copy()
-if isinstance(date_range, tuple) and len(date_range) == 2:
-    filtered = filtered[filtered["order_date"].dt.date.between(date_range[0], date_range[1])]
-filtered = filtered[filtered["category"].isin(categories) & filtered["state"].isin(states) & filtered["payment_method"].isin(payments)]
-
-if filtered.empty:
-    st.warning("No records match the selected filters. Please adjust the filters.")
+try:
+    raw = load_data()
+except Exception as exc:
+    st.error("The UCI dataset could not be loaded. Please refresh the app and try again.")
+    st.exception(exc)
     st.stop()
 
-revenue = filtered["sales_amount"].sum()
-orders = filtered["order_id"].nunique()
-customers = filtered["customer_id"].nunique()
+st.sidebar.header("Dashboard Filters")
+min_date, max_date = raw["order_date"].min().date(), raw["order_date"].max().date()
+date_range = st.sidebar.date_input("Invoice date range", value=(min_date, max_date), min_value=min_date, max_value=max_date)
+countries = st.sidebar.multiselect("Country", sorted(raw["country"].unique()), default=sorted(raw["country"].unique()))
+include_returns = st.sidebar.checkbox("Include cancellations and returns", value=False)
+
+df = raw.copy()
+if isinstance(date_range, tuple) and len(date_range) == 2:
+    df = df[df["order_date"].dt.date.between(date_range[0], date_range[1])]
+df = df[df["country"].isin(countries)]
+if not include_returns:
+    df = df[~df["is_cancellation"] & (df["quantity"] > 0) & (df["unit_price"] > 0)]
+
+if df.empty:
+    st.warning("No transactions match the selected filters. Adjust the filters and try again.")
+    st.stop()
+
+# Revenue is calculated from observed quantity × unit price and is denominated in GBP.
+revenue = df["line_revenue"].sum()
+orders = df["order_id"].nunique()
+customers = df["customer_id"].nunique()
+units = df["quantity"].sum()
 aov = revenue / orders if orders else 0
-m1,m2,m3,m4 = st.columns(4)
-m1.metric("Total Revenue", f"₹{revenue:,.0f}")
-m2.metric("Orders", f"{orders:,}")
-m3.metric("Unique Customers", f"{customers:,}")
-m4.metric("Average Order Value", f"₹{aov:,.0f}")
 
-st.divider()
-monthly = filtered.assign(month=filtered["order_date"].dt.to_period("M").astype(str)).groupby("month", as_index=False)["sales_amount"].sum()
-left,right = st.columns(2)
+m1, m2, m3, m4 = st.columns(4)
+m1.metric("Net Sales", f"£{revenue:,.2f}")
+m2.metric("Invoices", f"{orders:,}")
+m3.metric("Identified Customers", f"{customers:,}")
+m4.metric("Units Sold", f"{units:,.0f}")
+st.caption("Customer count excludes transactions where the original dataset has no CustomerID. Figures reflect the selected filters.")
+
+monthly = df.assign(month=df["order_date"].dt.to_period("M").astype(str)).groupby("month", as_index=False)["line_revenue"].sum()
+left, right = st.columns(2)
 with left:
-    st.subheader("Monthly Revenue Trend")
-    st.plotly_chart(px.line(monthly, x="month", y="sales_amount", markers=True, labels={"month":"Month","sales_amount":"Revenue (₹)"}), use_container_width=True)
+    st.subheader("Monthly Sales Trend")
+    st.plotly_chart(px.line(monthly, x="month", y="line_revenue", markers=True,
+        labels={"month":"Month", "line_revenue":"Sales (£)"}), use_container_width=True)
 with right:
-    st.subheader("Revenue by Category")
-    cat = filtered.groupby("category", as_index=False)["sales_amount"].sum().sort_values("sales_amount", ascending=False)
-    st.plotly_chart(px.pie(cat, names="category", values="sales_amount", hole=.45), use_container_width=True)
+    st.subheader("Sales by Country")
+    country_sales = df.groupby("country", as_index=False)["line_revenue"].sum().nlargest(12, "line_revenue")
+    st.plotly_chart(px.bar(country_sales.sort_values("line_revenue"), x="line_revenue", y="country",
+        orientation="h", labels={"line_revenue":"Sales (£)", "country":"Country"}), use_container_width=True)
 
-left,right = st.columns(2)
+left, right = st.columns(2)
 with left:
-    st.subheader("Top 10 Products")
-    top = filtered.groupby("product", as_index=False)["sales_amount"].sum().nlargest(10,"sales_amount")
-    st.plotly_chart(px.bar(top.sort_values("sales_amount"), x="sales_amount", y="product", orientation="h", labels={"sales_amount":"Revenue (₹)","product":"Product"}), use_container_width=True)
+    st.subheader("Top Products by Sales")
+    top_products = df.groupby("product", as_index=False)["line_revenue"].sum().nlargest(10, "line_revenue")
+    st.plotly_chart(px.bar(top_products.sort_values("line_revenue"), x="line_revenue", y="product",
+        orientation="h", labels={"line_revenue":"Sales (£)", "product":"Product"}), use_container_width=True)
 with right:
-    st.subheader("Revenue by State")
-    region = filtered.groupby("state", as_index=False)["sales_amount"].sum().sort_values("sales_amount", ascending=False)
-    st.plotly_chart(px.bar(region, x="state", y="sales_amount", color="state", labels={"sales_amount":"Revenue (₹)","state":"State"}), use_container_width=True)
+    st.subheader("Top Products by Quantity")
+    top_qty = df.groupby("product", as_index=False)["quantity"].sum().nlargest(10, "quantity")
+    st.plotly_chart(px.bar(top_qty.sort_values("quantity"), x="quantity", y="product",
+        orientation="h", labels={"quantity":"Units", "product":"Product"}), use_container_width=True)
 
-st.subheader("Payment Method Mix")
-pay = filtered.groupby("payment_method", as_index=False)["sales_amount"].sum()
-st.plotly_chart(px.bar(pay, x="payment_method", y="sales_amount", color="payment_method", labels={"payment_method":"Payment Method","sales_amount":"Revenue (₹)"}), use_container_width=True)
+st.subheader("Customer Segmentation (RFM)")
+identified = df.dropna(subset=["customer_id"]).copy()
+if not identified.empty:
+    snapshot = identified["order_date"].max() + pd.Timedelta(days=1)
+    rfm = identified.groupby("customer_id").agg(
+        recency=("order_date", lambda x: (snapshot - x.max()).days),
+        frequency=("order_id", "nunique"),
+        monetary=("line_revenue", "sum")
+    ).reset_index()
+    rfm["segment"] = "Regular"
+    rfm.loc[(rfm["recency"] <= rfm["recency"].quantile(.25)) & (rfm["frequency"] >= rfm["frequency"].quantile(.75)), "segment"] = "Best customers"
+    rfm.loc[rfm["recency"] >= rfm["recency"].quantile(.75), "segment"] = "At risk"
+    rfm.loc[(rfm["frequency"] == 1), "segment"] = "One-time"
+    seg = rfm.groupby("segment", as_index=False).agg(customers=("customer_id", "count"), sales=("monetary", "sum"))
+    st.plotly_chart(px.bar(seg, x="segment", y="customers", color="segment",
+        labels={"segment":"Customer segment", "customers":"Customers"}), use_container_width=True)
+else:
+    st.info("Customer IDs are unavailable for the selected transactions.")
 
 st.subheader("Business Insights")
-best_category = cat.iloc[0]["category"]
-best_product = top.sort_values("sales_amount", ascending=False).iloc[0]["product"]
-best_state = region.iloc[0]["state"]
-st.markdown(f"- **Leading category:** {best_category} contributes the highest revenue in the selected view.")
-st.markdown(f"- **Top product:** {best_product} is the highest-revenue product in the selected view.")
-st.markdown(f"- **Leading state:** {best_state} generates the most revenue in the selected view.")
-st.caption("Dataset note: This repository includes generated sample transactions. Replace the CSV with verified business data before making real business decisions.")
+best_country = df.groupby("country")["line_revenue"].sum().idxmax()
+best_product = df.groupby("product")["line_revenue"].sum().idxmax()
+st.markdown(f"- **Leading market:** {best_country} has the highest sales in the selected period.")
+st.markdown(f"- **Top product:** {best_product} has the highest sales in the selected period.")
+st.markdown(f"- **Average invoice value:** £{aov:,.2f} across {orders:,} invoices.")
 
-with st.expander("View filtered transaction data"):
-    st.dataframe(filtered.sort_values("order_date", ascending=False), use_container_width=True)
-st.download_button("Download filtered data as CSV", filtered.to_csv(index=False).encode("utf-8"), "filtered_ecommerce_sales.csv", "text/csv")
+with st.expander("Explore transaction records"):
+    st.dataframe(df.sort_values("order_date", ascending=False), use_container_width=True)
+st.download_button("Download filtered transactions", df.to_csv(index=False).encode("utf-8"),
+    "uci_online_retail_filtered.csv", "text/csv")
+
+st.divider()
+st.caption("Source: Chen, D. (2015). Online Retail. UCI Machine Learning Repository. DOI: 10.24432/C5BW33. Licensed under CC BY 4.0. Historical UK online retail data, 1 Dec 2010–9 Dec 2011. This is third-party research data, not your own company's live customer database.")
