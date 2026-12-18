@@ -90,13 +90,84 @@ def money(value: float) -> str:
 
 
 def show_chart(figure) -> None:
+    figure.update_layout(
+        template="plotly_white",
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        font=dict(family="Inter, Arial, sans-serif", color="#253047", size=12),
+        title_font=dict(size=16, color="#17233b"),
+        margin=dict(l=12, r=12, t=24, b=12),
+        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1),
+    )
+    figure.update_xaxes(showgrid=True, gridcolor="#edf0f5", zeroline=False)
+    figure.update_yaxes(showgrid=False, zeroline=False)
     st.plotly_chart(figure, use_container_width=True)
 
 
-st.title("Online Retail Sales")
-st.caption(
-    "A closer look at orders, products and customer activity "
-    "in the UCI Online Retail dataset."
+st.markdown(
+    """
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+    :root { --ink: #17233b; --muted: #778198; --accent: #d5ff62; --violet: #6657e8; }
+    html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
+    .stApp { background: #f5f6fa; color: var(--ink); }
+    [data-testid="stHeader"] { background: rgba(245,246,250,.88); }
+    [data-testid="stSidebar"] { background: #17233b; }
+    [data-testid="stSidebar"] * { color: #f4f6fc !important; }
+    [data-testid="stSidebar"] [data-baseweb="select"] div { color: #17233b !important; }
+    [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p { color: #c2c9d8 !important; }
+    .block-container { padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1440px; }
+    .hero {
+        background: linear-gradient(118deg, #17233b 0%, #29375a 72%, #5147a9 100%);
+        padding: 30px 34px; border-radius: 22px; color: white;
+        margin: 0 0 24px 0; position: relative; overflow: hidden;
+        box-shadow: 0 14px 34px rgba(25,35,62,.13);
+    }
+    .hero:after {
+        content: ''; position: absolute; width: 230px; height: 230px;
+        border: 1px solid rgba(213,255,98,.25); border-radius: 50%;
+        right: 7%; top: -115px; box-shadow: 0 0 0 28px rgba(213,255,98,.035), 0 0 0 58px rgba(213,255,98,.025);
+    }
+    .eyebrow { color: #d5ff62; text-transform: uppercase; letter-spacing: 2px;
+        font-size: 11px; font-weight: 700; margin-bottom: 10px; }
+    .hero h1 { font-family: 'Manrope', sans-serif; color: #fff; font-size: clamp(27px, 3vw, 38px);
+        font-weight: 800; margin: 0 0 8px 0; letter-spacing: -1.2px; }
+    .hero p { color: #cbd2e1; margin: 0; font-size: 14px; max-width: 650px; }
+    div[data-testid="stMetric"] {
+        background: white; border: 1px solid #e9ecf3; padding: 18px 20px;
+        border-radius: 16px; box-shadow: 0 5px 18px rgba(28,39,68,.035);
+    }
+    div[data-testid="stMetricLabel"] { color: #7c8498; font-size: 12px; font-weight: 600; }
+    div[data-testid="stMetricValue"] { color: #17233b; font-family: 'Manrope', sans-serif; font-weight: 800; }
+    div[data-testid="stTabs"] button { font-weight: 700; color: #778198; }
+    div[data-testid="stTabs"] button[aria-selected="true"] { color: #5147c8; border-bottom-color: #6657e8; }
+    div[data-testid="stPlotlyChart"], div[data-testid="stDataFrame"] {
+        background: white; border: 1px solid #e9ecf3; border-radius: 16px;
+        padding: 10px; box-shadow: 0 5px 18px rgba(28,39,68,.035);
+    }
+    h2, h3 { font-family: 'Manrope', sans-serif !important; color: #17233b !important; letter-spacing: -.3px; }
+    .stButton button, .stDownloadButton button {
+        background: #17233b; color: white; border: 0; border-radius: 10px; font-weight: 700;
+    }
+    .stButton button:hover, .stDownloadButton button:hover { background: #5147c8; color: white; border: 0; }
+    [data-testid="stCaptionContainer"] { color: #8790a3; }
+    hr { border-color: #e7eaf1; }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+st.markdown(
+    """
+    <section class="hero">
+      <div class="eyebrow">Retail intelligence · 2010—2011 dataset</div>
+      <h1>Know what’s selling.<br>See where growth comes from.</h1>
+      <p>Explore order patterns, product performance and customer activity in one place.
+      Adjust the filters to make the numbers tell a more useful story.</p>
+    </section>
+    """,
+    unsafe_allow_html=True,
 )
 
 try:
