@@ -134,6 +134,7 @@ st.markdown(
     [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p { color:#aebbd0 !important; font-size:12px; }
     [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color:#fff !important; }
     .brandline { display:flex; align-items:center; gap:10px; min-height:34px; margin:0 0 13px; padding-top:2px; color:#738099; font-size:10px; font-weight:800; letter-spacing:2px; text-transform:uppercase; line-height:1.4; }
+    .brand-meta { margin-left:auto; color:#7f8ba0; font-size:10px; letter-spacing:.8px; font-weight:700; }
     .brandmark { display:inline-flex; flex:0 0 30px; width:30px; height:30px; border-radius:9px; align-items:center; justify-content:center; background:var(--lime); color:#17233b; font-weight:900; font-size:16px; }
     .hero { display:flex; justify-content:space-between; align-items:center; gap:20px; min-height:190px; padding:25px 30px; border-radius:18px; color:#fff; background:radial-gradient(circle at 85% 10%,rgba(101,88,217,.45),transparent 27%),linear-gradient(120deg,#101a2c,#1d2c49 72%,#29365c); box-shadow:0 12px 30px rgba(16,26,44,.10); margin-bottom:18px; position:relative; overflow:hidden; }
     .hero:after { content:''; position:absolute; width:250px; height:250px; border:1px solid rgba(200,241,105,.22); border-radius:50%; right:11%; top:-155px; box-shadow:0 0 0 30px rgba(200,241,105,.035),0 0 0 62px rgba(200,241,105,.025); }
@@ -143,6 +144,18 @@ st.markdown(
     .hero-side { position:relative; z-index:1; min-width:155px; text-align:right; }
     .hero-side strong { display:block; color:var(--lime); font:800 23px 'Manrope',sans-serif; }
     .hero-side span { color:#aebbd0; font-size:10px; letter-spacing:1px; text-transform:uppercase; }
+    .hero-pill { display:inline-flex; align-items:center; gap:7px; color:#dce7f7; background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.13); border-radius:999px; padding:6px 10px; font-size:10px; font-weight:700; margin-top:15px; }
+    .hero-dot { width:6px; height:6px; border-radius:50%; background:#c8f169; display:inline-block; }
+    .kpi-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:13px; margin:0 0 8px; }
+    .kpi-card { background:#fff; border:1px solid #e6eaf1; border-radius:14px; padding:16px 17px 14px; min-height:112px; box-shadow:0 5px 16px rgba(22,34,57,.035); position:relative; overflow:hidden; }
+    .kpi-card:before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:#c8f169; }
+    .kpi-top { display:flex; justify-content:space-between; align-items:center; color:#77849a; font-size:11px; font-weight:700; }
+    .kpi-icon { width:27px; height:27px; display:grid; place-items:center; border-radius:8px; color:#5145c5; background:#f0efff; font-size:13px; }
+    .kpi-value { color:#17233b; font:800 clamp(19px,1.8vw,25px) 'Manrope',sans-serif; letter-spacing:-.6px; margin-top:11px; white-space:nowrap; }
+    .kpi-foot { color:#9aa4b3; font-size:10px; margin-top:4px; }
+    .workspace-head { display:flex; align-items:center; justify-content:space-between; margin:21px 0 7px; }
+    .workspace-title { color:#17233b; font:800 17px 'Manrope',sans-serif; letter-spacing:-.3px; }
+    .workspace-note { color:#8994a6; font-size:10px; }
     .section-label { color:#8792a5; font-size:10px; font-weight:800; letter-spacing:1.7px; text-transform:uppercase; margin:7px 0 10px; }
     div[data-testid="stMetric"] { background:#fff; border:1px solid var(--line); border-radius:13px; padding:13px 16px; box-shadow:0 4px 14px rgba(22,34,57,.03); min-height:88px; }
     div[data-testid="stMetricLabel"] { color:#7d899c; font-size:11px; font-weight:700; }
@@ -157,7 +170,8 @@ st.markdown(
     .stButton button:hover,.stDownloadButton button:hover { background:var(--violet); color:#fff; border:0; }
     [data-testid="stCaptionContainer"] { color:#8a95a7; font-size:11px; }
     hr { border-color:var(--line); }
-    @media(max-width:800px) { .block-container{padding:1.5rem 1rem 2rem;} .hero{padding:21px;min-height:165px;}.hero-side{display:none;} .hero h1{font-size:28px;} }
+    @media(max-width:800px) { .block-container{padding:1.5rem 1rem 2rem;} .hero{padding:21px;min-height:165px;}.hero-side{display:none;} .hero h1{font-size:28px;} .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;} .kpi-card{padding:13px;min-height:100px;} .kpi-value{font-size:18px;} .brand-meta{display:none;} }
+    @media(max-width:430px) { .kpi-grid{grid-template-columns:1fr 1fr;} .kpi-value{font-size:16px;} }
     </style>
     """,
     unsafe_allow_html=True,
@@ -165,13 +179,14 @@ st.markdown(
 
 st.markdown(
     """
-    <div class="brandline"><span class="brandmark">N</span> NORTHSTAR / COMMERCE INTELLIGENCE</div>
+    <div class="brandline"><span class="brandmark">N</span> NORTHSTAR / COMMERCE INTELLIGENCE <span class="brand-meta">BUSINESS INTELLIGENCE SUITE&nbsp; · &nbsp;DATA STORYTELLING</span></div>
     <section class="hero">
       <div>
         <div class="hero-kicker">Executive analytics workspace</div>
         <h1>Retail performance,<br>made clear.</h1>
-        <p>Track revenue, understand product demand and uncover customer behaviour
-        across the historical Online Retail dataset.</p>
+        <p>Explore revenue performance, product demand and customer behaviour through
+        an interactive view of the UCI Online Retail dataset.</p>
+        <div class="hero-pill"><span class="hero-dot"></span> HISTORICAL DATA · INTERACTIVE ANALYSIS</div>
       </div>
       <div class="hero-side"><strong>2010—2011</strong><span>Dataset period · UCI</span></div>
     </section>
@@ -190,7 +205,11 @@ except Exception:
     st.stop()
 
 with st.sidebar:
-    st.header("Filters")
+    st.markdown("### NORTHSTAR")
+    st.caption("COMMERCE INTELLIGENCE")
+    st.divider()
+    st.header("Explore data")
+    st.caption("Adjust the controls to update every view.")
     first_day = transactions["invoice_date"].min().date()
     last_day = transactions["invoice_date"].max().date()
     selected_dates = st.date_input(
@@ -234,18 +253,22 @@ units_sold = filtered["quantity"].sum()
 average_order = sales_total / invoice_count if invoice_count else 0
 
 st.markdown('<div class="section-label">Performance snapshot</div>', unsafe_allow_html=True)
-metric_cols = st.columns(4)
-metric_cols[0].metric("Sales", money(sales_total))
-metric_cols[1].metric("Invoices", f"{invoice_count:,}")
-metric_cols[2].metric("Customers", f"{customer_count:,}")
-metric_cols[3].metric("Units", f"{units_sold:,.0f}")
+kpi_html = f"""
+<div class="kpi-grid">
+  <div class="kpi-card"><div class="kpi-top">NET SALES <span class="kpi-icon">£</span></div><div class="kpi-value">{money(sales_total)}</div><div class="kpi-foot">Converted display value · INR</div></div>
+  <div class="kpi-card"><div class="kpi-top">INVOICES <span class="kpi-icon">▤</span></div><div class="kpi-value">{invoice_count:,}</div><div class="kpi-foot">Unique invoice references</div></div>
+  <div class="kpi-card"><div class="kpi-top">CUSTOMERS <span class="kpi-icon">◎</span></div><div class="kpi-value">{customer_count:,}</div><div class="kpi-foot">Customers with recorded IDs</div></div>
+  <div class="kpi-card"><div class="kpi-top">UNITS SOLD <span class="kpi-icon">▦</span></div><div class="kpi-value">{units_sold:,.0f}</div><div class="kpi-foot">Total units in selected records</div></div>
+</div>
+"""
+st.markdown(kpi_html, unsafe_allow_html=True)
 st.caption(
     f"Displayed values are converted from GBP at an indicative rate of "
     f"₹{GBP_TO_INR:.2f} per £1 (reference: {RATE_DATE}). "
     "The original dataset is denominated in GBP; INR values are for display."
 )
 
-st.markdown('<div class="section-label">Explore the numbers</div>', unsafe_allow_html=True)
+st.markdown('<div class="workspace-head"><span class="workspace-title">Analytics workspace</span><span class="workspace-note">FILTERED VIEW&nbsp; · &nbsp;LIVE INTERACTION</span></div>', unsafe_allow_html=True)
 
 monthly_sales = (
     filtered.assign(month=filtered["invoice_date"].dt.to_period("M").dt.to_timestamp())
