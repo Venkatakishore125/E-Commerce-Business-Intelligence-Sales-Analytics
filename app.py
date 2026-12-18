@@ -322,7 +322,7 @@ average_order = sales_total / invoice_count if invoice_count else 0
 st.markdown('<div class="section-label">Performance snapshot</div>', unsafe_allow_html=True)
 kpi_html = f"""
 <div class="kpi-grid">
-  <div class="kpi-card"><div class="kpi-top">NET SALES <span class="kpi-icon">£</span></div><div class="kpi-value">{money(sales_total)}</div><div class="kpi-foot">Converted display value · INR</div></div>
+  <div class="kpi-card"><div class="kpi-top">NET SALES <span class="kpi-icon">₹</span></div><div class="kpi-value">{money(sales_total)}</div><div class="kpi-foot">Converted display value · INR</div></div>
   <div class="kpi-card"><div class="kpi-top">INVOICES <span class="kpi-icon">▤</span></div><div class="kpi-value">{invoice_count:,}</div><div class="kpi-foot">Unique invoice references</div></div>
   <div class="kpi-card"><div class="kpi-top">CUSTOMERS <span class="kpi-icon">◎</span></div><div class="kpi-value">{customer_count:,}</div><div class="kpi-foot">Customers with recorded IDs</div></div>
   <div class="kpi-card"><div class="kpi-top">UNITS SOLD <span class="kpi-icon">▦</span></div><div class="kpi-value">{units_sold:,.0f}</div><div class="kpi-foot">Total units in selected records</div></div>
@@ -331,7 +331,7 @@ kpi_html = f"""
 st.markdown(kpi_html, unsafe_allow_html=True)
 st.caption(
     f"Displayed values are converted from GBP at an indicative rate of "
-    f"₹{SOURCE_TO_INR:.2f} per {SOURCE_CURRENCY}1 "
+    f"₹{SOURCE_TO_INR:.2f} per 1 {SOURCE_CURRENCY} "
     f"(reference: {GLOBAL_RATE_DATE if SOURCE_CURRENCY == 'USD' else RATE_DATE}). "
     f"Source values are denominated in {SOURCE_CURRENCY}; INR values are for display."
 )
@@ -342,12 +342,12 @@ monthly_sales = (
     filtered.assign(month=filtered["invoice_date"].dt.to_period("M").dt.to_timestamp())
     .groupby("month", as_index=False)["sales"].sum()
 )
-monthly_sales["sales_inr"] = monthly_sales["sales"] * GBP_TO_INR
+monthly_sales["sales_inr"] = monthly_sales["sales"] * SOURCE_TO_INR
 country_sales = (
     filtered.groupby("country", as_index=False)["sales"]
     .sum().nlargest(10, "sales").sort_values("sales")
 )
-country_sales["sales_inr"] = country_sales["sales"] * GBP_TO_INR
+country_sales["sales_inr"] = country_sales["sales"] * SOURCE_TO_INR
 
 sales_tab, products_tab, customers_tab, records_tab = st.tabs(
     ["01  Overview", "02  Product mix", "03  Customer intelligence", "04  Raw transactions"]
