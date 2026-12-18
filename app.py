@@ -263,8 +263,8 @@ try:
         SOURCE_TO_INR = GBP_TO_INR
 except Exception:
     st.error(
-        "I couldn't load the UCI dataset just now. Please refresh the page "
-        "and try again. The source workbook may be temporarily unavailable."
+        "I couldn't load the selected dataset just now. Please refresh the page "
+        "and try again. The source may be temporarily unavailable."
     )
     st.stop()
 
@@ -313,7 +313,7 @@ if filtered.empty:
     st.info("There are no rows for these filters. Try widening the date range or country selection.")
     st.stop()
 
-filtered["sales_inr"] = filtered["sales"] * GBP_TO_INR
+filtered["sales_inr"] = filtered["sales"] * SOURCE_TO_INR
 sales_total = filtered["sales"].sum()
 invoice_count = filtered["invoice"].nunique()
 customer_count = filtered["customer_id"].nunique()
