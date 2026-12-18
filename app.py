@@ -90,8 +90,8 @@ def load_transactions() -> pd.DataFrame:
 
 
 def money(value: float) -> str:
-    """Convert GBP to INR and format with Indian digit grouping."""
-    amount = f"{value * GBP_TO_INR:.0f}"
+    """Convert source currency to INR and format with Indian digit grouping."""
+    amount = f"{value * SOURCE_TO_INR:.0f}"
     if len(amount) > 3:
         last_three = amount[-3:]
         leading = amount[:-3]
@@ -101,6 +101,56 @@ def money(value: float) -> str:
             leading = leading[:-2]
         amount = ",".join(groups + [last_three])
     return f"₹{amount}"
+
+
+
+GLOBAL_DATA_URL = "https://raw.githubusercontent.com/abhiverma9756/Global_Superstore_dataset/main/cleaned_superstore.csv"
+USD_TO_INR = 92.30
+GLOBAL_RATE_DATE = "18 Dec 2026"
+SOURCE_CURRENCY = "GBP"
+SOURCE_TO_INR = GBP_TO_INR
+
+
+@st.cache_data(ttl=24 * 60 * 60, show_spinner="Loading Global Superstore data…")
+def load_global_superstore() -> pd.DataFrame:
+    """Load community-published Global Superstore records and normalize columns."""
+    raw = pd.read_csv(GLOBAL_DATA_URL, low_memory=False)
+    required_map = {
+        "Order.Date": "invoice_date",
+        "Order.ID": "invoice",
+        "Customer.ID": "customer_id",
+        "Product.Name": "product",
+        "Quantity": "quantity",
+        "Sales": "sales",
+        "Country": "country",
+    }
+    missing = [column for column in required_map if column not in raw.columns]
+    if missing:
+        raise ValueError("Global Superstore is missing columns: " + ", ".join(missing))
+
+    data = raw.rename(columns=required_map).copy()
+    data["invoice_date"] = pd.to_datetime(
+        data["invoice_date"], dayfirst=True, errors="coerce"
+    )
+    for column in ["quantity", "sales"]:
+        data[column] = pd.to_numeric(data[column], errors="coerce")
+    data["invoice"] = data["invoice"].astype(str).str.strip()
+    data["customer_id"] = data["customer_id"].astype("string")
+    data["product"] = data["product"].astype(str).str.strip()
+    data["country"] = data["country"].astype(str).str.strip()
+    data = data.dropna(
+        subset=["invoice_date", "invoice", "customer_id", "product",
+                "quantity", "sales", "country"]
+    )
+    data = data[data["country"].isin(
+        ["India", "United States", "United Kingdom"]
+    )].copy()
+    data["unit_price"] = data["sales"].div(data["quantity"].replace(0, pd.NA))
+    data["is_return"] = False
+    data["stock_code"] = data.get("Product.ID", data["product"]).astype(str)
+    data["sales"] = data["sales"].astype(float)
+    data["quantity"] = data["quantity"].astype(float)
+    return data
 
 
 def show_chart(figure) -> None:
@@ -195,8 +245,22 @@ st.markdown(
 )
 
 
+with st.sidebar:
+    dataset_choice = st.selectbox(
+        "Data source",
+        ["UCI Online Retail · UK", "Global Superstore · India / USA / UK"],
+        help="Switch between the original UK retail dataset and a separate three-market dataset."
+    )
+
 try:
-    transactions = load_transactions()
+    if dataset_choice.startswith("Global"):
+        transactions = load_global_superstore()
+        SOURCE_CURRENCY = "USD"
+        SOURCE_TO_INR = USD_TO_INR
+    else:
+        transactions = load_transactions()
+        SOURCE_CURRENCY = "GBP"
+        SOURCE_TO_INR = GBP_TO_INR
 except Exception:
     st.error(
         "I couldn't load the UCI dataset just now. Please refresh the page "
@@ -224,7 +288,11 @@ with st.sidebar:
         options=country_options,
         default=country_options,
     )
-    show_returns = st.checkbox("Include returns and cancellations", value=False)
+    if dataset_choice.startswith("Global"):
+        show_returns = False
+        st.caption("Returns are not included in this Global Superstore extract.")
+    else:
+        show_returns = st.checkbox("Include returns and cancellations", value=False)
 
 filtered = transactions.copy()
 if isinstance(selected_dates, (tuple, list)) and len(selected_dates) == 2:
@@ -264,8 +332,9 @@ kpi_html = f"""
 st.markdown(kpi_html, unsafe_allow_html=True)
 st.caption(
     f"Displayed values are converted from GBP at an indicative rate of "
-    f"₹{GBP_TO_INR:.2f} per £1 (reference: {RATE_DATE}). "
-    "The original dataset is denominated in GBP; INR values are for display."
+    f"₹{SOURCE_TO_INR:.2f} per {SOURCE_CURRENCY}1 "
+    f"(reference: {GLOBAL_RATE_DATE if SOURCE_CURRENCY == 'USD' else RATE_DATE}). "
+    f"Source values are denominated in {SOURCE_CURRENCY}; INR values are for display."
 )
 
 st.markdown('<div class="workspace-head"><span class="workspace-title">Analytics workspace</span><span class="workspace-note">FILTERED VIEW&nbsp; · &nbsp;LIVE INTERACTION</span></div>', unsafe_allow_html=True)
@@ -423,8 +492,12 @@ with records_tab:
 
 st.divider()
 st.caption(
-    "Dataset: Chen, D. (2015), Online Retail, UCI Machine Learning Repository. "
-    "DOI: 10.24432/C5BW33 · CC BY 4.0. "
-    "These are historical third-party transactions from 2010–2011, "
-    "not live sales or data from a business owned by the dashboard author."
+    (
+    "Dataset: Global Superstore community dataset (GitHub: abhiverma9756/Global_Superstore_dataset) "
+    "when Global Superstore is selected. Values are historical sample records, not live sales. "
+    if SOURCE_CURRENCY == "USD"
+    else "Dataset: Chen, D. (2015), Online Retail, UCI Machine Learning Repository. "
+         "DOI: 10.24432/C5BW33 · CC BY 4.0. Historical 2010–2011 sample records, not live sales. "
+)
++ "Neither dataset represents a business owned by the dashboard author."
 )
