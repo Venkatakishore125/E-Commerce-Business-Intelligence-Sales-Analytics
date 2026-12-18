@@ -16,6 +16,10 @@ DATA_URL = (
     "00352/Online%20Retail.xlsx"
 )
 
+# Indicative GBP-to-INR display rate; source values remain denominated in GBP.
+GBP_TO_INR = 118.05456
+RATE_DATE = "18 Dec 2026"
+
 
 @st.cache_data(ttl=24 * 60 * 60, show_spinner="Getting the retail data…")
 def load_transactions() -> pd.DataFrame:
@@ -86,7 +90,8 @@ def load_transactions() -> pd.DataFrame:
 
 
 def money(value: float) -> str:
-    return f"£{value:,.2f}"
+    """Convert GBP to INR and format using Indian digit grouping."""
+    return f"₹{value * GBP_TO_INR:,.0f}"
 
 
 def show_chart(figure) -> None:
@@ -228,8 +233,9 @@ metric_cols[1].metric("Invoices", f"{invoice_count:,}")
 metric_cols[2].metric("Customers", f"{customer_count:,}")
 metric_cols[3].metric("Units", f"{units_sold:,.0f}")
 st.caption(
-    "Sales are quantity × unit price and are shown in GBP. "
-    "Customer count includes only rows with a CustomerID."
+    f"Displayed values are converted from GBP at an indicative rate of "
+    f"₹{GBP_TO_INR:.2f} per £1 (reference: {RATE_DATE}). "
+    "The original dataset is denominated in GBP; INR values are for display."
 )
 
 st.divider()
@@ -238,30 +244,67 @@ monthly_sales = (
     filtered.assign(month=filtered["invoice_date"].dt.to_period("M").dt.to_timestamp())
     .groupby("month", as_index=False)["sales"].sum()
 )
+monthly_sales["sales_inr"] = monthly_sales["sales"] * GBP_TO_INR
 country_sales = (
     filtered.groupby("country", as_index=False)["sales"]
     .sum().nlargest(10, "sales").sort_values("sales")
 )
+country_sales["sales_inr"] = country_sales["sales"] * GBP_TO_INR
 
 sales_tab, products_tab, customers_tab, records_tab = st.tabs(
     ["Sales", "Products", "Customers", "Transactions"]
 )
+
+with st.expander("Recruiter view · Business performance brief", expanded=True):
+    st.markdown("### A quick read of the business")
+    total_matching = transactions[
+        transactions["invoice_date"].dt.date.between(
+            filtered["invoice_date"].min().date(), filtered["invoice_date"].max().date()
+        )
+        & transactions["country"].isin(selected_countries)
+    ]
+    return_share = total_matching["is_return"].mean() * 100 if len(total_matching) else 0
+    product_mix = filtered.groupby("product")["sales"].sum().sort_values(ascending=False)
+    top_product_share = (
+        product_mix.iloc[0] / product_mix.sum() * 100
+        if len(product_mix) and product_mix.sum() else 0
+    )
+    known_customers = filtered.dropna(subset=["customer_id"])
+    if known_customers.empty:
+        repeat_share = 0.0
+    else:
+        order_counts = known_customers.groupby("customer_id")["invoice"].nunique()
+        repeat_share = order_counts.gt(1).mean() * 100
+    peak_month = (
+        monthly_sales.loc[monthly_sales["sales"].idxmax(), "month"].strftime("%B %Y")
+        if not monthly_sales.empty else "Not available"
+    )
+    insight_cols = st.columns(3)
+    insight_cols[0].metric("Top product sales share", f"{top_product_share:.1f}%")
+    insight_cols[1].metric("Customers with repeat orders", f"{repeat_share:.1f}%")
+    insight_cols[2].metric("Return / cancellation lines", f"{return_share:.1f}%")
+    leading_product = product_mix.index[0] if len(product_mix) else "Not available"
+    st.markdown(f"**Peak sales month:** {peak_month}  \n**Leading product:** {leading_product}")
+    st.caption(
+        "These indicators are calculated from the selected historical records. "
+        "They are descriptive findings, not forecasts or proof of cause and effect."
+    )
 
 with sales_tab:
     left, right = st.columns(2)
     with left:
         st.subheader("Sales over time")
         chart = px.line(
-            monthly_sales, x="month", y="sales", markers=True,
-            labels={"month": "Month", "sales": "Sales (£)"},
+            monthly_sales, x="month", y="sales_inr", markers=True,
+            labels={"month": "Month", "sales_inr": "Sales (₹)"},
         )
         chart.update_layout(margin=dict(l=10, r=10, t=20, b=10))
         show_chart(chart)
     with right:
         st.subheader("Top countries")
         chart = px.bar(
-            country_sales, x="sales", y="country", orientation="h",
-            labels={"sales": "Sales (£)", "country": ""},
+            country_sales, x="sales_inr", y="country", orientation="h",
+            labels={"sales_inr": "Sales (₹)", "country": ""},
         )
         chart.update_layout(margin=dict(l=10, r=10, t=20, b=10))
         show_chart(chart)
