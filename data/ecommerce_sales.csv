@@ -1,0 +1,1201 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,discount_pct,payment_method,city,state,sales_amount
+ORD00001,2025-01-08,CUST0018,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00002,2025-01-15,CUST0035,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00003,2025-01-22,CUST0052,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00004,2025-01-29,CUST0069,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00005,2025-02-05,CUST0086,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00006,2025-02-12,CUST0103,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00007,2025-02-19,CUST0120,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00008,2025-02-26,CUST0137,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00009,2025-03-05,CUST0154,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00010,2025-03-12,CUST0171,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00011,2025-03-19,CUST0188,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00012,2025-03-26,CUST0205,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00013,2025-04-02,CUST0222,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00014,2025-04-09,CUST0239,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00015,2025-04-16,CUST0256,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00016,2025-04-23,CUST0273,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00017,2025-04-30,CUST0290,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00018,2025-05-07,CUST0307,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00019,2025-05-14,CUST0324,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00020,2025-05-21,CUST0341,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00021,2025-05-28,CUST0008,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00022,2025-06-04,CUST0025,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00023,2025-06-11,CUST0042,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00024,2025-06-18,CUST0059,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00025,2025-06-25,CUST0076,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00026,2025-07-02,CUST0093,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00027,2025-07-09,CUST0110,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00028,2025-07-16,CUST0127,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00029,2025-07-23,CUST0144,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00030,2025-07-30,CUST0161,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00031,2025-08-06,CUST0178,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00032,2025-08-13,CUST0195,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00033,2025-08-20,CUST0212,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00034,2025-08-27,CUST0229,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00035,2025-09-03,CUST0246,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00036,2025-09-10,CUST0263,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00037,2025-09-17,CUST0280,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00038,2025-09-24,CUST0297,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00039,2025-10-01,CUST0314,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00040,2025-10-08,CUST0331,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00041,2025-10-15,CUST0348,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00042,2025-10-22,CUST0015,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00043,2025-10-29,CUST0032,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00044,2025-11-05,CUST0049,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00045,2025-11-12,CUST0066,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00046,2025-11-19,CUST0083,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00047,2025-11-26,CUST0100,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00048,2025-12-03,CUST0117,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00049,2025-12-10,CUST0134,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00050,2025-12-17,CUST0151,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00051,2025-12-24,CUST0168,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00052,2025-12-31,CUST0185,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00053,2025-01-07,CUST0202,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00054,2025-01-14,CUST0219,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00055,2025-01-21,CUST0236,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00056,2025-01-28,CUST0253,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00057,2025-02-04,CUST0270,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00058,2025-02-11,CUST0287,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00059,2025-02-18,CUST0304,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00060,2025-02-25,CUST0321,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00061,2025-03-04,CUST0338,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00062,2025-03-11,CUST0005,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00063,2025-03-18,CUST0022,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00064,2025-03-25,CUST0039,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00065,2025-04-01,CUST0056,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00066,2025-04-08,CUST0073,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00067,2025-04-15,CUST0090,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00068,2025-04-22,CUST0107,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00069,2025-04-29,CUST0124,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00070,2025-05-06,CUST0141,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00071,2025-05-13,CUST0158,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00072,2025-05-20,CUST0175,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00073,2025-05-27,CUST0192,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00074,2025-06-03,CUST0209,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00075,2025-06-10,CUST0226,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00076,2025-06-17,CUST0243,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00077,2025-06-24,CUST0260,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00078,2025-07-01,CUST0277,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00079,2025-07-08,CUST0294,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00080,2025-07-15,CUST0311,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00081,2025-07-22,CUST0328,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00082,2025-07-29,CUST0345,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00083,2025-08-05,CUST0012,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00084,2025-08-12,CUST0029,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00085,2025-08-19,CUST0046,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00086,2025-08-26,CUST0063,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00087,2025-09-02,CUST0080,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00088,2025-09-09,CUST0097,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00089,2025-09-16,CUST0114,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00090,2025-09-23,CUST0131,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00091,2025-09-30,CUST0148,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00092,2025-10-07,CUST0165,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00093,2025-10-14,CUST0182,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00094,2025-10-21,CUST0199,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00095,2025-10-28,CUST0216,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00096,2025-11-04,CUST0233,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00097,2025-11-11,CUST0250,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00098,2025-11-18,CUST0267,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00099,2025-11-25,CUST0284,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00100,2025-12-02,CUST0301,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00101,2025-12-09,CUST0318,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00102,2025-12-16,CUST0335,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00103,2025-12-23,CUST0002,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00104,2025-12-30,CUST0019,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00105,2025-01-06,CUST0036,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00106,2025-01-13,CUST0053,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00107,2025-01-20,CUST0070,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00108,2025-01-27,CUST0087,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00109,2025-02-03,CUST0104,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00110,2025-02-10,CUST0121,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00111,2025-02-17,CUST0138,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00112,2025-02-24,CUST0155,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00113,2025-03-03,CUST0172,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00114,2025-03-10,CUST0189,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00115,2025-03-17,CUST0206,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00116,2025-03-24,CUST0223,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00117,2025-03-31,CUST0240,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00118,2025-04-07,CUST0257,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00119,2025-04-14,CUST0274,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00120,2025-04-21,CUST0291,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00121,2025-04-28,CUST0308,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00122,2025-05-05,CUST0325,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00123,2025-05-12,CUST0342,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00124,2025-05-19,CUST0009,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00125,2025-05-26,CUST0026,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00126,2025-06-02,CUST0043,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00127,2025-06-09,CUST0060,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00128,2025-06-16,CUST0077,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00129,2025-06-23,CUST0094,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00130,2025-06-30,CUST0111,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00131,2025-07-07,CUST0128,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00132,2025-07-14,CUST0145,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00133,2025-07-21,CUST0162,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00134,2025-07-28,CUST0179,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00135,2025-08-04,CUST0196,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00136,2025-08-11,CUST0213,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00137,2025-08-18,CUST0230,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00138,2025-08-25,CUST0247,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00139,2025-09-01,CUST0264,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00140,2025-09-08,CUST0281,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00141,2025-09-15,CUST0298,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00142,2025-09-22,CUST0315,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00143,2025-09-29,CUST0332,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00144,2025-10-06,CUST0349,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00145,2025-10-13,CUST0016,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00146,2025-10-20,CUST0033,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00147,2025-10-27,CUST0050,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00148,2025-11-03,CUST0067,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00149,2025-11-10,CUST0084,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00150,2025-11-17,CUST0101,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00151,2025-11-24,CUST0118,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00152,2025-12-01,CUST0135,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00153,2025-12-08,CUST0152,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00154,2025-12-15,CUST0169,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00155,2025-12-22,CUST0186,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00156,2025-12-29,CUST0203,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00157,2025-01-05,CUST0220,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00158,2025-01-12,CUST0237,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00159,2025-01-19,CUST0254,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00160,2025-01-26,CUST0271,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00161,2025-02-02,CUST0288,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00162,2025-02-09,CUST0305,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00163,2025-02-16,CUST0322,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00164,2025-02-23,CUST0339,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00165,2025-03-02,CUST0006,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00166,2025-03-09,CUST0023,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00167,2025-03-16,CUST0040,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00168,2025-03-23,CUST0057,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00169,2025-03-30,CUST0074,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00170,2025-04-06,CUST0091,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00171,2025-04-13,CUST0108,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00172,2025-04-20,CUST0125,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00173,2025-04-27,CUST0142,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00174,2025-05-04,CUST0159,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00175,2025-05-11,CUST0176,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00176,2025-05-18,CUST0193,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00177,2025-05-25,CUST0210,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00178,2025-06-01,CUST0227,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00179,2025-06-08,CUST0244,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00180,2025-06-15,CUST0261,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00181,2025-06-22,CUST0278,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00182,2025-06-29,CUST0295,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00183,2025-07-06,CUST0312,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00184,2025-07-13,CUST0329,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00185,2025-07-20,CUST0346,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00186,2025-07-27,CUST0013,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00187,2025-08-03,CUST0030,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00188,2025-08-10,CUST0047,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00189,2025-08-17,CUST0064,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00190,2025-08-24,CUST0081,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00191,2025-08-31,CUST0098,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00192,2025-09-07,CUST0115,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00193,2025-09-14,CUST0132,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00194,2025-09-21,CUST0149,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00195,2025-09-28,CUST0166,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00196,2025-10-05,CUST0183,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00197,2025-10-12,CUST0200,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00198,2025-10-19,CUST0217,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00199,2025-10-26,CUST0234,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00200,2025-11-02,CUST0251,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00201,2025-11-09,CUST0268,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00202,2025-11-16,CUST0285,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00203,2025-11-23,CUST0302,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00204,2025-11-30,CUST0319,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00205,2025-12-07,CUST0336,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00206,2025-12-14,CUST0003,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00207,2025-12-21,CUST0020,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00208,2025-12-28,CUST0037,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00209,2025-01-04,CUST0054,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00210,2025-01-11,CUST0071,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00211,2025-01-18,CUST0088,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00212,2025-01-25,CUST0105,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00213,2025-02-01,CUST0122,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00214,2025-02-08,CUST0139,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00215,2025-02-15,CUST0156,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00216,2025-02-22,CUST0173,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00217,2025-03-01,CUST0190,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00218,2025-03-08,CUST0207,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00219,2025-03-15,CUST0224,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00220,2025-03-22,CUST0241,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00221,2025-03-29,CUST0258,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00222,2025-04-05,CUST0275,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00223,2025-04-12,CUST0292,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00224,2025-04-19,CUST0309,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00225,2025-04-26,CUST0326,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00226,2025-05-03,CUST0343,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00227,2025-05-10,CUST0010,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00228,2025-05-17,CUST0027,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00229,2025-05-24,CUST0044,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00230,2025-05-31,CUST0061,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00231,2025-06-07,CUST0078,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00232,2025-06-14,CUST0095,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00233,2025-06-21,CUST0112,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00234,2025-06-28,CUST0129,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00235,2025-07-05,CUST0146,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00236,2025-07-12,CUST0163,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00237,2025-07-19,CUST0180,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00238,2025-07-26,CUST0197,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00239,2025-08-02,CUST0214,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00240,2025-08-09,CUST0231,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00241,2025-08-16,CUST0248,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00242,2025-08-23,CUST0265,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00243,2025-08-30,CUST0282,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00244,2025-09-06,CUST0299,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00245,2025-09-13,CUST0316,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00246,2025-09-20,CUST0333,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00247,2025-09-27,CUST0350,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00248,2025-10-04,CUST0017,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00249,2025-10-11,CUST0034,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00250,2025-10-18,CUST0051,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00251,2025-10-25,CUST0068,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00252,2025-11-01,CUST0085,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00253,2025-11-08,CUST0102,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00254,2025-11-15,CUST0119,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00255,2025-11-22,CUST0136,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00256,2025-11-29,CUST0153,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00257,2025-12-06,CUST0170,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00258,2025-12-13,CUST0187,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00259,2025-12-20,CUST0204,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00260,2025-12-27,CUST0221,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00261,2025-01-03,CUST0238,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00262,2025-01-10,CUST0255,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00263,2025-01-17,CUST0272,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00264,2025-01-24,CUST0289,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00265,2025-01-31,CUST0306,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00266,2025-02-07,CUST0323,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00267,2025-02-14,CUST0340,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00268,2025-02-21,CUST0007,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00269,2025-02-28,CUST0024,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00270,2025-03-07,CUST0041,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00271,2025-03-14,CUST0058,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00272,2025-03-21,CUST0075,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00273,2025-03-28,CUST0092,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00274,2025-04-04,CUST0109,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00275,2025-04-11,CUST0126,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00276,2025-04-18,CUST0143,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00277,2025-04-25,CUST0160,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00278,2025-05-02,CUST0177,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00279,2025-05-09,CUST0194,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00280,2025-05-16,CUST0211,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00281,2025-05-23,CUST0228,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00282,2025-05-30,CUST0245,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00283,2025-06-06,CUST0262,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00284,2025-06-13,CUST0279,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00285,2025-06-20,CUST0296,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00286,2025-06-27,CUST0313,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00287,2025-07-04,CUST0330,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00288,2025-07-11,CUST0347,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00289,2025-07-18,CUST0014,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00290,2025-07-25,CUST0031,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00291,2025-08-01,CUST0048,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00292,2025-08-08,CUST0065,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00293,2025-08-15,CUST0082,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00294,2025-08-22,CUST0099,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00295,2025-08-29,CUST0116,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00296,2025-09-05,CUST0133,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00297,2025-09-12,CUST0150,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00298,2025-09-19,CUST0167,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00299,2025-09-26,CUST0184,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00300,2025-10-03,CUST0201,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00301,2025-10-10,CUST0218,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00302,2025-10-17,CUST0235,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00303,2025-10-24,CUST0252,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00304,2025-10-31,CUST0269,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00305,2025-11-07,CUST0286,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00306,2025-11-14,CUST0303,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00307,2025-11-21,CUST0320,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00308,2025-11-28,CUST0337,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00309,2025-12-05,CUST0004,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00310,2025-12-12,CUST0021,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00311,2025-12-19,CUST0038,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00312,2025-12-26,CUST0055,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00313,2025-01-02,CUST0072,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00314,2025-01-09,CUST0089,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00315,2025-01-16,CUST0106,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00316,2025-01-23,CUST0123,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00317,2025-01-30,CUST0140,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00318,2025-02-06,CUST0157,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00319,2025-02-13,CUST0174,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00320,2025-02-20,CUST0191,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00321,2025-02-27,CUST0208,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00322,2025-03-06,CUST0225,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00323,2025-03-13,CUST0242,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00324,2025-03-20,CUST0259,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00325,2025-03-27,CUST0276,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00326,2025-04-03,CUST0293,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00327,2025-04-10,CUST0310,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00328,2025-04-17,CUST0327,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00329,2025-04-24,CUST0344,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00330,2025-05-01,CUST0011,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00331,2025-05-08,CUST0028,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00332,2025-05-15,CUST0045,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00333,2025-05-22,CUST0062,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00334,2025-05-29,CUST0079,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00335,2025-06-05,CUST0096,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00336,2025-06-12,CUST0113,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00337,2025-06-19,CUST0130,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00338,2025-06-26,CUST0147,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00339,2025-07-03,CUST0164,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00340,2025-07-10,CUST0181,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00341,2025-07-17,CUST0198,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00342,2025-07-24,CUST0215,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00343,2025-07-31,CUST0232,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00344,2025-08-07,CUST0249,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00345,2025-08-14,CUST0266,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00346,2025-08-21,CUST0283,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00347,2025-08-28,CUST0300,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00348,2025-09-04,CUST0317,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00349,2025-09-11,CUST0334,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00350,2025-09-18,CUST0001,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00351,2025-09-25,CUST0018,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00352,2025-10-02,CUST0035,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00353,2025-10-09,CUST0052,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00354,2025-10-16,CUST0069,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00355,2025-10-23,CUST0086,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00356,2025-10-30,CUST0103,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00357,2025-11-06,CUST0120,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00358,2025-11-13,CUST0137,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00359,2025-11-20,CUST0154,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00360,2025-11-27,CUST0171,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00361,2025-12-04,CUST0188,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00362,2025-12-11,CUST0205,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00363,2025-12-18,CUST0222,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00364,2025-12-25,CUST0239,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00365,2025-01-01,CUST0256,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00366,2025-01-08,CUST0273,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00367,2025-01-15,CUST0290,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00368,2025-01-22,CUST0307,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00369,2025-01-29,CUST0324,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00370,2025-02-05,CUST0341,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00371,2025-02-12,CUST0008,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00372,2025-02-19,CUST0025,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00373,2025-02-26,CUST0042,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00374,2025-03-05,CUST0059,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00375,2025-03-12,CUST0076,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00376,2025-03-19,CUST0093,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00377,2025-03-26,CUST0110,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00378,2025-04-02,CUST0127,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00379,2025-04-09,CUST0144,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00380,2025-04-16,CUST0161,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00381,2025-04-23,CUST0178,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00382,2025-04-30,CUST0195,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00383,2025-05-07,CUST0212,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00384,2025-05-14,CUST0229,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00385,2025-05-21,CUST0246,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00386,2025-05-28,CUST0263,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00387,2025-06-04,CUST0280,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00388,2025-06-11,CUST0297,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00389,2025-06-18,CUST0314,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00390,2025-06-25,CUST0331,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00391,2025-07-02,CUST0348,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00392,2025-07-09,CUST0015,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00393,2025-07-16,CUST0032,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00394,2025-07-23,CUST0049,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00395,2025-07-30,CUST0066,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00396,2025-08-06,CUST0083,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00397,2025-08-13,CUST0100,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00398,2025-08-20,CUST0117,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00399,2025-08-27,CUST0134,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00400,2025-09-03,CUST0151,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00401,2025-09-10,CUST0168,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00402,2025-09-17,CUST0185,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00403,2025-09-24,CUST0202,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00404,2025-10-01,CUST0219,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00405,2025-10-08,CUST0236,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00406,2025-10-15,CUST0253,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00407,2025-10-22,CUST0270,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00408,2025-10-29,CUST0287,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00409,2025-11-05,CUST0304,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00410,2025-11-12,CUST0321,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00411,2025-11-19,CUST0338,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00412,2025-11-26,CUST0005,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00413,2025-12-03,CUST0022,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00414,2025-12-10,CUST0039,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00415,2025-12-17,CUST0056,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00416,2025-12-24,CUST0073,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00417,2025-12-31,CUST0090,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00418,2025-01-07,CUST0107,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00419,2025-01-14,CUST0124,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00420,2025-01-21,CUST0141,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00421,2025-01-28,CUST0158,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00422,2025-02-04,CUST0175,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00423,2025-02-11,CUST0192,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00424,2025-02-18,CUST0209,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00425,2025-02-25,CUST0226,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00426,2025-03-04,CUST0243,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00427,2025-03-11,CUST0260,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00428,2025-03-18,CUST0277,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00429,2025-03-25,CUST0294,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00430,2025-04-01,CUST0311,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00431,2025-04-08,CUST0328,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00432,2025-04-15,CUST0345,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00433,2025-04-22,CUST0012,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00434,2025-04-29,CUST0029,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00435,2025-05-06,CUST0046,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00436,2025-05-13,CUST0063,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00437,2025-05-20,CUST0080,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00438,2025-05-27,CUST0097,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00439,2025-06-03,CUST0114,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00440,2025-06-10,CUST0131,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00441,2025-06-17,CUST0148,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00442,2025-06-24,CUST0165,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00443,2025-07-01,CUST0182,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00444,2025-07-08,CUST0199,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00445,2025-07-15,CUST0216,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00446,2025-07-22,CUST0233,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00447,2025-07-29,CUST0250,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00448,2025-08-05,CUST0267,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00449,2025-08-12,CUST0284,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00450,2025-08-19,CUST0301,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00451,2025-08-26,CUST0318,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00452,2025-09-02,CUST0335,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00453,2025-09-09,CUST0002,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00454,2025-09-16,CUST0019,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00455,2025-09-23,CUST0036,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00456,2025-09-30,CUST0053,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00457,2025-10-07,CUST0070,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00458,2025-10-14,CUST0087,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00459,2025-10-21,CUST0104,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00460,2025-10-28,CUST0121,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00461,2025-11-04,CUST0138,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00462,2025-11-11,CUST0155,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00463,2025-11-18,CUST0172,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00464,2025-11-25,CUST0189,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00465,2025-12-02,CUST0206,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00466,2025-12-09,CUST0223,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00467,2025-12-16,CUST0240,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00468,2025-12-23,CUST0257,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00469,2025-12-30,CUST0274,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00470,2025-01-06,CUST0291,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00471,2025-01-13,CUST0308,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00472,2025-01-20,CUST0325,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00473,2025-01-27,CUST0342,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00474,2025-02-03,CUST0009,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00475,2025-02-10,CUST0026,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00476,2025-02-17,CUST0043,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00477,2025-02-24,CUST0060,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00478,2025-03-03,CUST0077,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00479,2025-03-10,CUST0094,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00480,2025-03-17,CUST0111,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00481,2025-03-24,CUST0128,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00482,2025-03-31,CUST0145,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00483,2025-04-07,CUST0162,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00484,2025-04-14,CUST0179,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00485,2025-04-21,CUST0196,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00486,2025-04-28,CUST0213,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00487,2025-05-05,CUST0230,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00488,2025-05-12,CUST0247,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00489,2025-05-19,CUST0264,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00490,2025-05-26,CUST0281,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00491,2025-06-02,CUST0298,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00492,2025-06-09,CUST0315,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00493,2025-06-16,CUST0332,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00494,2025-06-23,CUST0349,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00495,2025-06-30,CUST0016,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00496,2025-07-07,CUST0033,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00497,2025-07-14,CUST0050,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00498,2025-07-21,CUST0067,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00499,2025-07-28,CUST0084,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00500,2025-08-04,CUST0101,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00501,2025-08-11,CUST0118,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00502,2025-08-18,CUST0135,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00503,2025-08-25,CUST0152,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00504,2025-09-01,CUST0169,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00505,2025-09-08,CUST0186,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00506,2025-09-15,CUST0203,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00507,2025-09-22,CUST0220,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00508,2025-09-29,CUST0237,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00509,2025-10-06,CUST0254,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00510,2025-10-13,CUST0271,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00511,2025-10-20,CUST0288,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00512,2025-10-27,CUST0305,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00513,2025-11-03,CUST0322,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00514,2025-11-10,CUST0339,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00515,2025-11-17,CUST0006,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00516,2025-11-24,CUST0023,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00517,2025-12-01,CUST0040,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00518,2025-12-08,CUST0057,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00519,2025-12-15,CUST0074,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00520,2025-12-22,CUST0091,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00521,2025-12-29,CUST0108,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00522,2025-01-05,CUST0125,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00523,2025-01-12,CUST0142,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00524,2025-01-19,CUST0159,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00525,2025-01-26,CUST0176,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00526,2025-02-02,CUST0193,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00527,2025-02-09,CUST0210,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00528,2025-02-16,CUST0227,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00529,2025-02-23,CUST0244,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00530,2025-03-02,CUST0261,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00531,2025-03-09,CUST0278,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00532,2025-03-16,CUST0295,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00533,2025-03-23,CUST0312,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00534,2025-03-30,CUST0329,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00535,2025-04-06,CUST0346,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00536,2025-04-13,CUST0013,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00537,2025-04-20,CUST0030,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00538,2025-04-27,CUST0047,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00539,2025-05-04,CUST0064,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00540,2025-05-11,CUST0081,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00541,2025-05-18,CUST0098,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00542,2025-05-25,CUST0115,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00543,2025-06-01,CUST0132,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00544,2025-06-08,CUST0149,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00545,2025-06-15,CUST0166,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00546,2025-06-22,CUST0183,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00547,2025-06-29,CUST0200,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00548,2025-07-06,CUST0217,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00549,2025-07-13,CUST0234,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00550,2025-07-20,CUST0251,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00551,2025-07-27,CUST0268,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00552,2025-08-03,CUST0285,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00553,2025-08-10,CUST0302,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00554,2025-08-17,CUST0319,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00555,2025-08-24,CUST0336,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00556,2025-08-31,CUST0003,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00557,2025-09-07,CUST0020,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00558,2025-09-14,CUST0037,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00559,2025-09-21,CUST0054,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00560,2025-09-28,CUST0071,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00561,2025-10-05,CUST0088,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00562,2025-10-12,CUST0105,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00563,2025-10-19,CUST0122,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00564,2025-10-26,CUST0139,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00565,2025-11-02,CUST0156,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00566,2025-11-09,CUST0173,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00567,2025-11-16,CUST0190,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00568,2025-11-23,CUST0207,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00569,2025-11-30,CUST0224,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00570,2025-12-07,CUST0241,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00571,2025-12-14,CUST0258,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00572,2025-12-21,CUST0275,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00573,2025-12-28,CUST0292,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00574,2025-01-04,CUST0309,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00575,2025-01-11,CUST0326,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00576,2025-01-18,CUST0343,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00577,2025-01-25,CUST0010,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00578,2025-02-01,CUST0027,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00579,2025-02-08,CUST0044,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00580,2025-02-15,CUST0061,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00581,2025-02-22,CUST0078,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00582,2025-03-01,CUST0095,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00583,2025-03-08,CUST0112,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00584,2025-03-15,CUST0129,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00585,2025-03-22,CUST0146,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00586,2025-03-29,CUST0163,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00587,2025-04-05,CUST0180,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00588,2025-04-12,CUST0197,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00589,2025-04-19,CUST0214,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00590,2025-04-26,CUST0231,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00591,2025-05-03,CUST0248,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00592,2025-05-10,CUST0265,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00593,2025-05-17,CUST0282,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00594,2025-05-24,CUST0299,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00595,2025-05-31,CUST0316,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00596,2025-06-07,CUST0333,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00597,2025-06-14,CUST0350,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00598,2025-06-21,CUST0017,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00599,2025-06-28,CUST0034,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00600,2025-07-05,CUST0051,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00601,2025-07-12,CUST0068,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00602,2025-07-19,CUST0085,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00603,2025-07-26,CUST0102,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00604,2025-08-02,CUST0119,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00605,2025-08-09,CUST0136,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00606,2025-08-16,CUST0153,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00607,2025-08-23,CUST0170,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00608,2025-08-30,CUST0187,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00609,2025-09-06,CUST0204,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00610,2025-09-13,CUST0221,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00611,2025-09-20,CUST0238,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00612,2025-09-27,CUST0255,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00613,2025-10-04,CUST0272,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00614,2025-10-11,CUST0289,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00615,2025-10-18,CUST0306,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00616,2025-10-25,CUST0323,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00617,2025-11-01,CUST0340,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00618,2025-11-08,CUST0007,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00619,2025-11-15,CUST0024,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00620,2025-11-22,CUST0041,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00621,2025-11-29,CUST0058,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00622,2025-12-06,CUST0075,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00623,2025-12-13,CUST0092,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00624,2025-12-20,CUST0109,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00625,2025-12-27,CUST0126,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00626,2025-01-03,CUST0143,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00627,2025-01-10,CUST0160,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00628,2025-01-17,CUST0177,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00629,2025-01-24,CUST0194,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00630,2025-01-31,CUST0211,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00631,2025-02-07,CUST0228,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00632,2025-02-14,CUST0245,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00633,2025-02-21,CUST0262,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00634,2025-02-28,CUST0279,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00635,2025-03-07,CUST0296,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00636,2025-03-14,CUST0313,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00637,2025-03-21,CUST0330,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00638,2025-03-28,CUST0347,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00639,2025-04-04,CUST0014,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00640,2025-04-11,CUST0031,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00641,2025-04-18,CUST0048,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00642,2025-04-25,CUST0065,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00643,2025-05-02,CUST0082,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00644,2025-05-09,CUST0099,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00645,2025-05-16,CUST0116,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00646,2025-05-23,CUST0133,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00647,2025-05-30,CUST0150,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00648,2025-06-06,CUST0167,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00649,2025-06-13,CUST0184,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00650,2025-06-20,CUST0201,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00651,2025-06-27,CUST0218,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00652,2025-07-04,CUST0235,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00653,2025-07-11,CUST0252,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00654,2025-07-18,CUST0269,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00655,2025-07-25,CUST0286,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00656,2025-08-01,CUST0303,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00657,2025-08-08,CUST0320,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00658,2025-08-15,CUST0337,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00659,2025-08-22,CUST0004,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00660,2025-08-29,CUST0021,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00661,2025-09-05,CUST0038,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00662,2025-09-12,CUST0055,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00663,2025-09-19,CUST0072,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00664,2025-09-26,CUST0089,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00665,2025-10-03,CUST0106,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00666,2025-10-10,CUST0123,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00667,2025-10-17,CUST0140,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00668,2025-10-24,CUST0157,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00669,2025-10-31,CUST0174,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00670,2025-11-07,CUST0191,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00671,2025-11-14,CUST0208,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00672,2025-11-21,CUST0225,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00673,2025-11-28,CUST0242,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00674,2025-12-05,CUST0259,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00675,2025-12-12,CUST0276,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00676,2025-12-19,CUST0293,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00677,2025-12-26,CUST0310,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00678,2025-01-02,CUST0327,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00679,2025-01-09,CUST0344,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00680,2025-01-16,CUST0011,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00681,2025-01-23,CUST0028,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00682,2025-01-30,CUST0045,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00683,2025-02-06,CUST0062,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00684,2025-02-13,CUST0079,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00685,2025-02-20,CUST0096,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00686,2025-02-27,CUST0113,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00687,2025-03-06,CUST0130,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00688,2025-03-13,CUST0147,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00689,2025-03-20,CUST0164,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00690,2025-03-27,CUST0181,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00691,2025-04-03,CUST0198,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00692,2025-04-10,CUST0215,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00693,2025-04-17,CUST0232,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00694,2025-04-24,CUST0249,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00695,2025-05-01,CUST0266,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00696,2025-05-08,CUST0283,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00697,2025-05-15,CUST0300,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00698,2025-05-22,CUST0317,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00699,2025-05-29,CUST0334,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00700,2025-06-05,CUST0001,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00701,2025-06-12,CUST0018,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00702,2025-06-19,CUST0035,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00703,2025-06-26,CUST0052,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00704,2025-07-03,CUST0069,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00705,2025-07-10,CUST0086,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00706,2025-07-17,CUST0103,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00707,2025-07-24,CUST0120,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00708,2025-07-31,CUST0137,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00709,2025-08-07,CUST0154,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00710,2025-08-14,CUST0171,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00711,2025-08-21,CUST0188,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00712,2025-08-28,CUST0205,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00713,2025-09-04,CUST0222,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00714,2025-09-11,CUST0239,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00715,2025-09-18,CUST0256,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00716,2025-09-25,CUST0273,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00717,2025-10-02,CUST0290,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00718,2025-10-09,CUST0307,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00719,2025-10-16,CUST0324,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00720,2025-10-23,CUST0341,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00721,2025-10-30,CUST0008,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00722,2025-11-06,CUST0025,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00723,2025-11-13,CUST0042,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00724,2025-11-20,CUST0059,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00725,2025-11-27,CUST0076,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00726,2025-12-04,CUST0093,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00727,2025-12-11,CUST0110,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00728,2025-12-18,CUST0127,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00729,2025-12-25,CUST0144,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00730,2025-01-01,CUST0161,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00731,2025-01-08,CUST0178,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00732,2025-01-15,CUST0195,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00733,2025-01-22,CUST0212,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00734,2025-01-29,CUST0229,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00735,2025-02-05,CUST0246,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00736,2025-02-12,CUST0263,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00737,2025-02-19,CUST0280,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00738,2025-02-26,CUST0297,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00739,2025-03-05,CUST0314,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00740,2025-03-12,CUST0331,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00741,2025-03-19,CUST0348,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00742,2025-03-26,CUST0015,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00743,2025-04-02,CUST0032,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00744,2025-04-09,CUST0049,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00745,2025-04-16,CUST0066,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00746,2025-04-23,CUST0083,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00747,2025-04-30,CUST0100,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00748,2025-05-07,CUST0117,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00749,2025-05-14,CUST0134,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00750,2025-05-21,CUST0151,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00751,2025-05-28,CUST0168,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00752,2025-06-04,CUST0185,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00753,2025-06-11,CUST0202,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00754,2025-06-18,CUST0219,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00755,2025-06-25,CUST0236,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00756,2025-07-02,CUST0253,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00757,2025-07-09,CUST0270,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00758,2025-07-16,CUST0287,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00759,2025-07-23,CUST0304,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00760,2025-07-30,CUST0321,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00761,2025-08-06,CUST0338,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00762,2025-08-13,CUST0005,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00763,2025-08-20,CUST0022,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00764,2025-08-27,CUST0039,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00765,2025-09-03,CUST0056,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00766,2025-09-10,CUST0073,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00767,2025-09-17,CUST0090,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00768,2025-09-24,CUST0107,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00769,2025-10-01,CUST0124,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00770,2025-10-08,CUST0141,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00771,2025-10-15,CUST0158,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00772,2025-10-22,CUST0175,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00773,2025-10-29,CUST0192,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00774,2025-11-05,CUST0209,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00775,2025-11-12,CUST0226,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00776,2025-11-19,CUST0243,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00777,2025-11-26,CUST0260,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00778,2025-12-03,CUST0277,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00779,2025-12-10,CUST0294,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00780,2025-12-17,CUST0311,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00781,2025-12-24,CUST0328,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00782,2025-12-31,CUST0345,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00783,2025-01-07,CUST0012,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00784,2025-01-14,CUST0029,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00785,2025-01-21,CUST0046,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00786,2025-01-28,CUST0063,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00787,2025-02-04,CUST0080,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00788,2025-02-11,CUST0097,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00789,2025-02-18,CUST0114,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00790,2025-02-25,CUST0131,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00791,2025-03-04,CUST0148,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00792,2025-03-11,CUST0165,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00793,2025-03-18,CUST0182,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00794,2025-03-25,CUST0199,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00795,2025-04-01,CUST0216,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00796,2025-04-08,CUST0233,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00797,2025-04-15,CUST0250,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00798,2025-04-22,CUST0267,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00799,2025-04-29,CUST0284,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00800,2025-05-06,CUST0301,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00801,2025-05-13,CUST0318,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00802,2025-05-20,CUST0335,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00803,2025-05-27,CUST0002,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00804,2025-06-03,CUST0019,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00805,2025-06-10,CUST0036,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00806,2025-06-17,CUST0053,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00807,2025-06-24,CUST0070,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00808,2025-07-01,CUST0087,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00809,2025-07-08,CUST0104,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00810,2025-07-15,CUST0121,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00811,2025-07-22,CUST0138,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00812,2025-07-29,CUST0155,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00813,2025-08-05,CUST0172,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00814,2025-08-12,CUST0189,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00815,2025-08-19,CUST0206,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00816,2025-08-26,CUST0223,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00817,2025-09-02,CUST0240,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00818,2025-09-09,CUST0257,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00819,2025-09-16,CUST0274,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00820,2025-09-23,CUST0291,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00821,2025-09-30,CUST0308,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00822,2025-10-07,CUST0325,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00823,2025-10-14,CUST0342,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00824,2025-10-21,CUST0009,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00825,2025-10-28,CUST0026,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00826,2025-11-04,CUST0043,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00827,2025-11-11,CUST0060,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00828,2025-11-18,CUST0077,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00829,2025-11-25,CUST0094,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00830,2025-12-02,CUST0111,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00831,2025-12-09,CUST0128,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00832,2025-12-16,CUST0145,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00833,2025-12-23,CUST0162,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00834,2025-12-30,CUST0179,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00835,2025-01-06,CUST0196,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00836,2025-01-13,CUST0213,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00837,2025-01-20,CUST0230,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00838,2025-01-27,CUST0247,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00839,2025-02-03,CUST0264,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00840,2025-02-10,CUST0281,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00841,2025-02-17,CUST0298,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00842,2025-02-24,CUST0315,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00843,2025-03-03,CUST0332,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00844,2025-03-10,CUST0349,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00845,2025-03-17,CUST0016,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00846,2025-03-24,CUST0033,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00847,2025-03-31,CUST0050,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00848,2025-04-07,CUST0067,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00849,2025-04-14,CUST0084,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00850,2025-04-21,CUST0101,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00851,2025-04-28,CUST0118,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00852,2025-05-05,CUST0135,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00853,2025-05-12,CUST0152,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00854,2025-05-19,CUST0169,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00855,2025-05-26,CUST0186,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00856,2025-06-02,CUST0203,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00857,2025-06-09,CUST0220,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00858,2025-06-16,CUST0237,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00859,2025-06-23,CUST0254,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00860,2025-06-30,CUST0271,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00861,2025-07-07,CUST0288,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00862,2025-07-14,CUST0305,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00863,2025-07-21,CUST0322,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00864,2025-07-28,CUST0339,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00865,2025-08-04,CUST0006,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00866,2025-08-11,CUST0023,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00867,2025-08-18,CUST0040,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00868,2025-08-25,CUST0057,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00869,2025-09-01,CUST0074,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00870,2025-09-08,CUST0091,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00871,2025-09-15,CUST0108,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00872,2025-09-22,CUST0125,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00873,2025-09-29,CUST0142,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00874,2025-10-06,CUST0159,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00875,2025-10-13,CUST0176,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00876,2025-10-20,CUST0193,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00877,2025-10-27,CUST0210,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00878,2025-11-03,CUST0227,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00879,2025-11-10,CUST0244,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00880,2025-11-17,CUST0261,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00881,2025-11-24,CUST0278,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00882,2025-12-01,CUST0295,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00883,2025-12-08,CUST0312,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00884,2025-12-15,CUST0329,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00885,2025-12-22,CUST0346,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00886,2025-12-29,CUST0013,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00887,2025-01-05,CUST0030,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00888,2025-01-12,CUST0047,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00889,2025-01-19,CUST0064,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00890,2025-01-26,CUST0081,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00891,2025-02-02,CUST0098,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00892,2025-02-09,CUST0115,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00893,2025-02-16,CUST0132,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00894,2025-02-23,CUST0149,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00895,2025-03-02,CUST0166,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00896,2025-03-09,CUST0183,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00897,2025-03-16,CUST0200,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00898,2025-03-23,CUST0217,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00899,2025-03-30,CUST0234,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00900,2025-04-06,CUST0251,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00901,2025-04-13,CUST0268,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00902,2025-04-20,CUST0285,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00903,2025-04-27,CUST0302,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00904,2025-05-04,CUST0319,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00905,2025-05-11,CUST0336,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00906,2025-05-18,CUST0003,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00907,2025-05-25,CUST0020,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00908,2025-06-01,CUST0037,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00909,2025-06-08,CUST0054,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00910,2025-06-15,CUST0071,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00911,2025-06-22,CUST0088,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00912,2025-06-29,CUST0105,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00913,2025-07-06,CUST0122,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00914,2025-07-13,CUST0139,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00915,2025-07-20,CUST0156,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00916,2025-07-27,CUST0173,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00917,2025-08-03,CUST0190,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00918,2025-08-10,CUST0207,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00919,2025-08-17,CUST0224,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00920,2025-08-24,CUST0241,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00921,2025-08-31,CUST0258,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00922,2025-09-07,CUST0275,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00923,2025-09-14,CUST0292,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00924,2025-09-21,CUST0309,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00925,2025-09-28,CUST0326,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00926,2025-10-05,CUST0343,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00927,2025-10-12,CUST0010,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00928,2025-10-19,CUST0027,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00929,2025-10-26,CUST0044,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00930,2025-11-02,CUST0061,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00931,2025-11-09,CUST0078,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00932,2025-11-16,CUST0095,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00933,2025-11-23,CUST0112,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00934,2025-11-30,CUST0129,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00935,2025-12-07,CUST0146,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00936,2025-12-14,CUST0163,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00937,2025-12-21,CUST0180,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00938,2025-12-28,CUST0197,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00939,2025-01-04,CUST0214,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00940,2025-01-11,CUST0231,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00941,2025-01-18,CUST0248,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00942,2025-01-25,CUST0265,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00943,2025-02-01,CUST0282,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00944,2025-02-08,CUST0299,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00945,2025-02-15,CUST0316,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00946,2025-02-22,CUST0333,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00947,2025-03-01,CUST0350,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00948,2025-03-08,CUST0017,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00949,2025-03-15,CUST0034,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00950,2025-03-22,CUST0051,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00951,2025-03-29,CUST0068,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00952,2025-04-05,CUST0085,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00953,2025-04-12,CUST0102,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00954,2025-04-19,CUST0119,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00955,2025-04-26,CUST0136,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00956,2025-05-03,CUST0153,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00957,2025-05-10,CUST0170,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00958,2025-05-17,CUST0187,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00959,2025-05-24,CUST0204,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD00960,2025-05-31,CUST0221,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD00961,2025-06-07,CUST0238,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD00962,2025-06-14,CUST0255,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD00963,2025-06-21,CUST0272,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD00964,2025-06-28,CUST0289,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD00965,2025-07-05,CUST0306,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD00966,2025-07-12,CUST0323,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD00967,2025-07-19,CUST0340,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD00968,2025-07-26,CUST0007,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD00969,2025-08-02,CUST0024,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD00970,2025-08-09,CUST0041,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD00971,2025-08-16,CUST0058,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD00972,2025-08-23,CUST0075,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD00973,2025-08-30,CUST0092,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD00974,2025-09-06,CUST0109,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD00975,2025-09-13,CUST0126,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD00976,2025-09-20,CUST0143,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD00977,2025-09-27,CUST0160,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD00978,2025-10-04,CUST0177,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD00979,2025-10-11,CUST0194,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD00980,2025-10-18,CUST0211,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD00981,2025-10-25,CUST0228,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD00982,2025-11-01,CUST0245,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD00983,2025-11-08,CUST0262,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD00984,2025-11-15,CUST0279,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD00985,2025-11-22,CUST0296,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD00986,2025-11-29,CUST0313,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD00987,2025-12-06,CUST0330,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD00988,2025-12-13,CUST0347,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD00989,2025-12-20,CUST0014,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD00990,2025-12-27,CUST0031,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD00991,2025-01-03,CUST0048,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD00992,2025-01-10,CUST0065,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD00993,2025-01-17,CUST0082,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD00994,2025-01-24,CUST0099,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD00995,2025-01-31,CUST0116,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD00996,2025-02-07,CUST0133,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD00997,2025-02-14,CUST0150,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD00998,2025-02-21,CUST0167,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD00999,2025-02-28,CUST0184,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD01000,2025-03-07,CUST0201,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD01001,2025-03-14,CUST0218,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD01002,2025-03-21,CUST0235,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD01003,2025-03-28,CUST0252,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD01004,2025-04-04,CUST0269,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD01005,2025-04-11,CUST0286,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD01006,2025-04-18,CUST0303,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD01007,2025-04-25,CUST0320,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD01008,2025-05-02,CUST0337,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD01009,2025-05-09,CUST0004,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD01010,2025-05-16,CUST0021,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD01011,2025-05-23,CUST0038,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD01012,2025-05-30,CUST0055,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD01013,2025-06-06,CUST0072,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD01014,2025-06-13,CUST0089,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD01015,2025-06-20,CUST0106,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD01016,2025-06-27,CUST0123,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD01017,2025-07-04,CUST0140,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD01018,2025-07-11,CUST0157,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD01019,2025-07-18,CUST0174,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD01020,2025-07-25,CUST0191,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD01021,2025-08-01,CUST0208,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD01022,2025-08-08,CUST0225,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD01023,2025-08-15,CUST0242,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD01024,2025-08-22,CUST0259,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD01025,2025-08-29,CUST0276,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD01026,2025-09-05,CUST0293,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD01027,2025-09-12,CUST0310,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD01028,2025-09-19,CUST0327,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD01029,2025-09-26,CUST0344,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD01030,2025-10-03,CUST0011,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD01031,2025-10-10,CUST0028,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD01032,2025-10-17,CUST0045,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD01033,2025-10-24,CUST0062,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD01034,2025-10-31,CUST0079,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD01035,2025-11-07,CUST0096,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD01036,2025-11-14,CUST0113,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD01037,2025-11-21,CUST0130,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD01038,2025-11-28,CUST0147,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD01039,2025-12-05,CUST0164,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD01040,2025-12-12,CUST0181,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD01041,2025-12-19,CUST0198,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD01042,2025-12-26,CUST0215,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD01043,2025-01-02,CUST0232,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD01044,2025-01-09,CUST0249,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD01045,2025-01-16,CUST0266,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD01046,2025-01-23,CUST0283,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD01047,2025-01-30,CUST0300,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD01048,2025-02-06,CUST0317,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD01049,2025-02-13,CUST0334,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD01050,2025-02-20,CUST0001,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD01051,2025-02-27,CUST0018,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD01052,2025-03-06,CUST0035,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD01053,2025-03-13,CUST0052,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD01054,2025-03-20,CUST0069,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD01055,2025-03-27,CUST0086,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD01056,2025-04-03,CUST0103,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD01057,2025-04-10,CUST0120,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD01058,2025-04-17,CUST0137,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD01059,2025-04-24,CUST0154,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD01060,2025-05-01,CUST0171,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD01061,2025-05-08,CUST0188,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD01062,2025-05-15,CUST0205,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD01063,2025-05-22,CUST0222,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD01064,2025-05-29,CUST0239,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD01065,2025-06-05,CUST0256,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD01066,2025-06-12,CUST0273,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD01067,2025-06-19,CUST0290,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD01068,2025-06-26,CUST0307,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD01069,2025-07-03,CUST0324,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD01070,2025-07-10,CUST0341,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD01071,2025-07-17,CUST0008,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD01072,2025-07-24,CUST0025,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD01073,2025-07-31,CUST0042,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD01074,2025-08-07,CUST0059,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD01075,2025-08-14,CUST0076,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD01076,2025-08-21,CUST0093,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD01077,2025-08-28,CUST0110,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD01078,2025-09-04,CUST0127,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD01079,2025-09-11,CUST0144,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD01080,2025-09-18,CUST0161,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD01081,2025-09-25,CUST0178,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD01082,2025-10-02,CUST0195,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD01083,2025-10-09,CUST0212,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD01084,2025-10-16,CUST0229,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD01085,2025-10-23,CUST0246,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD01086,2025-10-30,CUST0263,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD01087,2025-11-06,CUST0280,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD01088,2025-11-13,CUST0297,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD01089,2025-11-20,CUST0314,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD01090,2025-11-27,CUST0331,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD01091,2025-12-04,CUST0348,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD01092,2025-12-11,CUST0015,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD01093,2025-12-18,CUST0032,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD01094,2025-12-25,CUST0049,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD01095,2025-01-01,CUST0066,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD01096,2025-01-08,CUST0083,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD01097,2025-01-15,CUST0100,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD01098,2025-01-22,CUST0117,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD01099,2025-01-29,CUST0134,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD01100,2025-02-05,CUST0151,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD01101,2025-02-12,CUST0168,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD01102,2025-02-19,CUST0185,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD01103,2025-02-26,CUST0202,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD01104,2025-03-05,CUST0219,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD01105,2025-03-12,CUST0236,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD01106,2025-03-19,CUST0253,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD01107,2025-03-26,CUST0270,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD01108,2025-04-02,CUST0287,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD01109,2025-04-09,CUST0304,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD01110,2025-04-16,CUST0321,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD01111,2025-04-23,CUST0338,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD01112,2025-04-30,CUST0005,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD01113,2025-05-07,CUST0022,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD01114,2025-05-14,CUST0039,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD01115,2025-05-21,CUST0056,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD01116,2025-05-28,CUST0073,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD01117,2025-06-04,CUST0090,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD01118,2025-06-11,CUST0107,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD01119,2025-06-18,CUST0124,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD01120,2025-06-25,CUST0141,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD01121,2025-07-02,CUST0158,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD01122,2025-07-09,CUST0175,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD01123,2025-07-16,CUST0192,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD01124,2025-07-23,CUST0209,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD01125,2025-07-30,CUST0226,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD01126,2025-08-06,CUST0243,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD01127,2025-08-13,CUST0260,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD01128,2025-08-20,CUST0277,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD01129,2025-08-27,CUST0294,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD01130,2025-09-03,CUST0311,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD01131,2025-09-10,CUST0328,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD01132,2025-09-17,CUST0345,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD01133,2025-09-24,CUST0012,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD01134,2025-10-01,CUST0029,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD01135,2025-10-08,CUST0046,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD01136,2025-10-15,CUST0063,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD01137,2025-10-22,CUST0080,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD01138,2025-10-29,CUST0097,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD01139,2025-11-05,CUST0114,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD01140,2025-11-12,CUST0131,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD01141,2025-11-19,CUST0148,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD01142,2025-11-26,CUST0165,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD01143,2025-12-03,CUST0182,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD01144,2025-12-10,CUST0199,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD01145,2025-12-17,CUST0216,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD01146,2025-12-24,CUST0233,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD01147,2025-12-31,CUST0250,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD01148,2025-01-07,CUST0267,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD01149,2025-01-14,CUST0284,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD01150,2025-01-21,CUST0301,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD01151,2025-01-28,CUST0318,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD01152,2025-02-04,CUST0335,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD01153,2025-02-11,CUST0002,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD01154,2025-02-18,CUST0019,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD01155,2025-02-25,CUST0036,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD01156,2025-03-04,CUST0053,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD01157,2025-03-11,CUST0070,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD01158,2025-03-18,CUST0087,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD01159,2025-03-25,CUST0104,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD01160,2025-04-01,CUST0121,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
+ORD01161,2025-04-08,CUST0138,Wireless Mouse,Accessories,4,599,5,Credit Card,Ahmedabad,Gujarat,2276.20
+ORD01162,2025-04-15,CUST0155,SSD Drive,Electronics,2,4999,10,Debit Card,Pune,Maharashtra,8998.20
+ORD01163,2025-04-22,CUST0172,Monitor,Electronics,5,12499,15,Net Banking,Bengaluru,Karnataka,53120.75
+ORD01164,2025-04-29,CUST0189,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Kolkata,West Bengal,3117.60
+ORD01165,2025-05-06,CUST0206,Desk Lamp,Home Office,1,1199,0,UPI,Mumbai,Maharashtra,1199.00
+ORD01166,2025-05-13,CUST0223,Headphones,Electronics,4,3499,5,Credit Card,Hyderabad,Telangana,13296.20
+ORD01167,2025-05-20,CUST0240,USB-C Hub,Accessories,2,899,10,Debit Card,Delhi,Delhi,1618.20
+ORD01168,2025-05-27,CUST0257,Phone Case,Accessories,5,399,15,Net Banking,Chennai,Tamil Nadu,1695.75
+ORD01169,2025-06-03,CUST0274,Webcam,Electronics,3,2799,20,Cash on Delivery,Ahmedabad,Gujarat,6717.60
+ORD01170,2025-06-10,CUST0291,Keyboard,Accessories,1,1599,0,UPI,Pune,Maharashtra,1599.00
+ORD01171,2025-06-17,CUST0308,Wireless Mouse,Accessories,4,599,5,Credit Card,Bengaluru,Karnataka,2276.20
+ORD01172,2025-06-24,CUST0325,SSD Drive,Electronics,2,4999,10,Debit Card,Kolkata,West Bengal,8998.20
+ORD01173,2025-07-01,CUST0342,Monitor,Electronics,5,12499,15,Net Banking,Mumbai,Maharashtra,53120.75
+ORD01174,2025-07-08,CUST0009,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Hyderabad,Telangana,3117.60
+ORD01175,2025-07-15,CUST0026,Desk Lamp,Home Office,1,1199,0,UPI,Delhi,Delhi,1199.00
+ORD01176,2025-07-22,CUST0043,Headphones,Electronics,4,3499,5,Credit Card,Chennai,Tamil Nadu,13296.20
+ORD01177,2025-07-29,CUST0060,USB-C Hub,Accessories,2,899,10,Debit Card,Ahmedabad,Gujarat,1618.20
+ORD01178,2025-08-05,CUST0077,Phone Case,Accessories,5,399,15,Net Banking,Pune,Maharashtra,1695.75
+ORD01179,2025-08-12,CUST0094,Webcam,Electronics,3,2799,20,Cash on Delivery,Bengaluru,Karnataka,6717.60
+ORD01180,2025-08-19,CUST0111,Keyboard,Accessories,1,1599,0,UPI,Kolkata,West Bengal,1599.00
+ORD01181,2025-08-26,CUST0128,Wireless Mouse,Accessories,4,599,5,Credit Card,Mumbai,Maharashtra,2276.20
+ORD01182,2025-09-02,CUST0145,SSD Drive,Electronics,2,4999,10,Debit Card,Hyderabad,Telangana,8998.20
+ORD01183,2025-09-09,CUST0162,Monitor,Electronics,5,12499,15,Net Banking,Delhi,Delhi,53120.75
+ORD01184,2025-09-16,CUST0179,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Chennai,Tamil Nadu,3117.60
+ORD01185,2025-09-23,CUST0196,Desk Lamp,Home Office,1,1199,0,UPI,Ahmedabad,Gujarat,1199.00
+ORD01186,2025-09-30,CUST0213,Headphones,Electronics,4,3499,5,Credit Card,Pune,Maharashtra,13296.20
+ORD01187,2025-10-07,CUST0230,USB-C Hub,Accessories,2,899,10,Debit Card,Bengaluru,Karnataka,1618.20
+ORD01188,2025-10-14,CUST0247,Phone Case,Accessories,5,399,15,Net Banking,Kolkata,West Bengal,1695.75
+ORD01189,2025-10-21,CUST0264,Webcam,Electronics,3,2799,20,Cash on Delivery,Mumbai,Maharashtra,6717.60
+ORD01190,2025-10-28,CUST0281,Keyboard,Accessories,1,1599,0,UPI,Hyderabad,Telangana,1599.00
+ORD01191,2025-11-04,CUST0298,Wireless Mouse,Accessories,4,599,5,Credit Card,Delhi,Delhi,2276.20
+ORD01192,2025-11-11,CUST0315,SSD Drive,Electronics,2,4999,10,Debit Card,Chennai,Tamil Nadu,8998.20
+ORD01193,2025-11-18,CUST0332,Monitor,Electronics,5,12499,15,Net Banking,Ahmedabad,Gujarat,53120.75
+ORD01194,2025-11-25,CUST0349,Laptop Stand,Electronics,3,1299,20,Cash on Delivery,Pune,Maharashtra,3117.60
+ORD01195,2025-12-02,CUST0016,Desk Lamp,Home Office,1,1199,0,UPI,Bengaluru,Karnataka,1199.00
+ORD01196,2025-12-09,CUST0033,Headphones,Electronics,4,3499,5,Credit Card,Kolkata,West Bengal,13296.20
+ORD01197,2025-12-16,CUST0050,USB-C Hub,Accessories,2,899,10,Debit Card,Mumbai,Maharashtra,1618.20
+ORD01198,2025-12-23,CUST0067,Phone Case,Accessories,5,399,15,Net Banking,Hyderabad,Telangana,1695.75
+ORD01199,2025-12-30,CUST0084,Webcam,Electronics,3,2799,20,Cash on Delivery,Delhi,Delhi,6717.60
+ORD01200,2025-01-06,CUST0101,Keyboard,Accessories,1,1599,0,UPI,Chennai,Tamil Nadu,1599.00
