@@ -1,80 +1,96 @@
-# E-Commerce Business Intelligence – Sales Analytics
+# E-Commerce Business Intelligence & Sales Analytics
 
-This project is a small sales analysis dashboard built with Python. It uses transaction records from the UCI Online Retail dataset to explore sales over time, product performance, country-level sales and repeat customer activity.
+I built this project to explore how everyday retail transactions can be turned into useful business information. The dashboard brings sales, products, countries and customer activity into one place, making it easier to spot patterns and ask better questions about the data.
 
-I built it as a practical way to work through a business dataset: clean the records, calculate a few useful measures, and make the results easy to explore.
+**Live dashboard:** [Open the app](https://venkatakishore125-e-commerce-business-intelligence-s-app-gtfaad.streamlit.app/)
 
-## Live dashboard
+## What you can explore
 
-**[Open the live E-Commerce Business Intelligence Dashboard](https://venkatakishore125-e-commerce-business-intelligence-s-app-gtfaad.streamlit.app/)**
+- Key figures such as sales, invoices, customers and units sold.
+- Date and country filters, with an option to include returns.
+- Sales trends over time, along with top-performing countries and products.
+- Customer groups using a straightforward RFM-style approach.
+- A filtered transaction table with CSV export.
+- Two datasets: UCI Online Retail and Global Superstore.
 
-## What the dashboard covers
+This is a learning and exploratory analytics project. It is not a forecasting system, and the sample data should not be treated as current company performance.
 
-- Sales, invoice count, customer count and units sold
-- Filters for invoice date, country and returns
-- Monthly sales trend
-- Countries with the highest recorded sales
-- Products ranked by sales and quantity
-- A simple RFM-style customer grouping
-- A table of filtered transaction lines with CSV export
+## Data sources
 
-## Dataset
+You can switch between these two historical datasets in the dashboard.
 
-The dashboard supports two data sources:
+### UCI Online Retail
 
-1. **UCI Online Retail** — the original UK historical transaction dataset.
-2. **Global Superstore** — a separate community-published global retail dataset, including all countries available in the source file.
+- 541,909 transaction-line records.
+- Covers 1 December 2010 to 9 December 2011.
+- Includes invoice, product, quantity, date, unit price, customer ID and country fields.
+- Original currency: GBP.
+- Source: [UCI Machine Learning Repository – Online Retail](https://doi.org/10.24432/C5BW33).
+- Licence: CC BY 4.0.
 
-**UCI Online Retail**
-- 541,909 transaction-line records in the published dataset
-- Historical records dated 1 December 2010 to 9 December 2011
-- Includes invoice number, product code, description, quantity, invoice date, unit price, customer ID and country
-- Source currency: British pounds (GBP)
+### Global Superstore
 
-**Global Superstore**
-- Loaded from the community-hosted [Global Superstore dataset repository](https://github.com/abhiverma9756/Global_Superstore_dataset)
-- Includes country, order, customer, product, sales, profit and shipping fields; the dashboard uses all countries present in the source file
-- Source currency: US dollars (USD)
-- Historical sample data, not live business data
+- Loaded from the community-maintained [Global Superstore dataset repository](https://github.com/abhiverma9756/Global_Superstore_dataset).
+- Includes order, customer, product, country, sales, profit and shipping information.
+- The dashboard uses the countries available in the source file.
+- Original currency: USD.
+- Historical sample data, not a live store feed. Check the source repository for its dataset terms.
 
-Both datasets are converted to INR for display using indicative rates (GBP ₹118.05456 and USD ₹92.30, reference 18 Dec 2026). These are display conversions, not the datasets' original accounting currencies. The UCI Online Retail dataset is licensed under **CC BY 4.0**; check the Global Superstore repository for its own dataset terms.
+For easier comparison, the dashboard displays converted values in INR using indicative reference rates (GBP ₹118.05456 and USD ₹92.30, dated 18 December 2026). These conversions are for display only; the source currencies remain GBP and USD.
 
-Both sources contain historical sample transactions for learning and analysis. They are not live data and do not belong to a business operated by me. Customer identifiers are dataset IDs, not contact details.
+## Tools used
 
-**Dataset citation:** Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
+- Python
+- Streamlit
+- Pandas
+- Plotly
+- ucimlrepo
 
 ## Run it locally
 
-Use Python 3.10 or newer.
+Python 3.10 or newer is supported. Python 3.11.9 is a suitable version to use.
 
-```bash
+1. Clone the repository:
+
+~~~bash
+git clone https://github.com/Venkatakishore125/E-Commerce-Business-Intelligence-Sales-Analytics.git
+cd E-Commerce-Business-Intelligence-Sales-Analytics
+~~~
+
+2. Install the dependencies:
+
+~~~bash
 pip install -r requirements.txt
+~~~
+
+3. Start the dashboard:
+
+~~~bash
 streamlit run app.py
-```
+~~~
 
-The app retrieves the selected dataset from UCI or the community-hosted Global Superstore CSV and caches it for 24 hours. An internet connection is required for the initial load and whenever the cache expires.
+The app downloads the selected dataset when needed and caches it for 24 hours. An internet connection is required for the initial download and after the cache expires.
 
-## Deploy with Streamlit Community Cloud
+## A few calculation notes
 
-1. Open Streamlit Community Cloud and sign in.
-2. Choose **New app**.
-3. Select this repository and the `main` branch.
-4. Set the main file path to `app.py`.
-5. Deploy.
-
-## Notes on the calculations
-
-- UCI sales are calculated as `Quantity × UnitPrice`; Global Superstore sales use the source `Sales` field.
-- Returns and cancellations are excluded by default. Use the sidebar option to include them.
-- Customer counts and customer grouping use records with a CustomerID.
-- The customer grouping is a simple RFM-style analysis, not a predictive model.
-- Results change when the date, country or returns filters change.
+- UCI Online Retail sales are calculated as quantity multiplied by unit price.
+- Global Superstore sales use the Sales field provided in that dataset.
+- Returns and cancellations are excluded by default where the source provides the relevant information. The sidebar lets you change the returns setting.
+- Customer counts and customer groupings use records with a customer ID.
+- The RFM-style grouping is descriptive analysis, not a machine-learning prediction.
+- Charts and totals respond to the filters selected in the dashboard.
 
 ## Project structure
 
-```text
+~~~text
 .
 ├── app.py
 ├── requirements.txt
 └── README.md
-```
+~~~
+
+## About the data
+
+These public datasets are historical examples used for practice and analysis. They are not live sales records, and customer identifiers are dataset IDs rather than personal contact information.
+
+**UCI dataset reference:** Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
