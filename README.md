@@ -21,12 +21,19 @@ The dashboard supports two data sources:
 1. **UCI Online Retail** — the original UK historical transaction dataset.
 2. **Global Superstore** — a separate community-published global retail dataset, including all countries available in the source file.
 
+**UCI Online Retail**
 - 541,909 transaction-line records in the published dataset
 - Historical records dated 1 December 2010 to 9 December 2011
 - Includes invoice number, product code, description, quantity, invoice date, unit price, customer ID and country
-- UCI source values are in British pounds (GBP); Global Superstore source values are in US dollars (USD). The dashboard converts both to INR for display using indicative rates (GBP ₹118.05456 and USD ₹92.30, reference 18 Dec 2026). These are display conversions, not the datasets' original accounting currencies.
-- Global Superstore data is loaded from the community-hosted [Global Superstore dataset repository](https://github.com/abhiverma9756/Global_Superstore_dataset). It is a historical sample, not live business data.
-- Licensed under **CC BY 4.0**
+- Source currency: British pounds (GBP)
+
+**Global Superstore**
+- Loaded from the community-hosted [Global Superstore dataset repository](https://github.com/abhiverma9756/Global_Superstore_dataset)
+- Includes country, order, customer, product, sales, profit and shipping fields; the dashboard uses all countries present in the source file
+- Source currency: US dollars (USD)
+- Historical sample data, not live business data
+
+Both datasets are converted to INR for display using indicative rates (GBP ₹118.05456 and USD ₹92.30, reference 18 Dec 2026). These are display conversions, not the datasets' original accounting currencies. The UCI Online Retail dataset is licensed under **CC BY 4.0**; check the Global Superstore repository for its own dataset terms.
 
 Both sources contain historical sample transactions for learning and analysis. They are not live data and do not belong to a business operated by me. Customer identifiers are dataset IDs, not contact details.
 
@@ -53,7 +60,7 @@ The app retrieves the selected dataset from UCI or the community-hosted Global S
 
 ## Notes on the calculations
 
-- Sales are calculated as `Quantity × UnitPrice`.
+- UCI sales are calculated as `Quantity × UnitPrice`; Global Superstore sales use the source `Sales` field.
 - Returns and cancellations are excluded by default. Use the sidebar option to include them.
 - Customer counts and customer grouping use records with a CustomerID.
 - The customer grouping is a simple RFM-style analysis, not a predictive model.
