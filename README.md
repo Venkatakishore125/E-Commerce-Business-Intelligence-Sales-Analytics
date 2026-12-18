@@ -4,6 +4,10 @@ This project is a small sales analysis dashboard built with Python. It uses tran
 
 I built it as a practical way to work through a business dataset: clean the records, calculate a few useful measures, and make the results easy to explore.
 
+## Live dashboard
+
+**[Open the live E-Commerce Business Intelligence Dashboard](https://venkatakishore125-e-commerce-business-intelligence-s-app-gtfaad.streamlit.app/)**
+
 ## What the dashboard covers
 
 - Sales, invoice count, customer count and units sold
