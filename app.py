@@ -234,11 +234,11 @@ st.markdown(
       <div>
         <div class="hero-kicker">Executive analytics workspace</div>
         <h1>Retail performance,<br>made clear.</h1>
-        <p>Explore revenue performance, product demand and customer behaviour through
-        an interactive view of the UCI Online Retail dataset.</p>
+        <p>Explore revenue performance, product demand and customer behaviour across
+        historical retail transactions with interactive market-level analysis.</p>
         <div class="hero-pill"><span class="hero-dot"></span> HISTORICAL DATA · INTERACTIVE ANALYSIS</div>
       </div>
-      <div class="hero-side"><strong>2010—2011</strong><span>Dataset period · UCI</span></div>
+      <div class="hero-side"><strong>3 MARKETS</strong><span>India · USA · UK</span></div>
     </section>
     """,
     unsafe_allow_html=True,
