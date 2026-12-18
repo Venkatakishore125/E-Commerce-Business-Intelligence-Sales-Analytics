@@ -90,8 +90,17 @@ def load_transactions() -> pd.DataFrame:
 
 
 def money(value: float) -> str:
-    """Convert GBP to INR and format using Indian digit grouping."""
-    return f"₹{value * GBP_TO_INR:,.0f}"
+    """Convert GBP to INR and format with Indian digit grouping."""
+    amount = f"{value * GBP_TO_INR:.0f}"
+    if len(amount) > 3:
+        last_three = amount[-3:]
+        leading = amount[:-3]
+        groups = []
+        while leading:
+            groups.insert(0, leading[-2:])
+            leading = leading[:-2]
+        amount = ",".join(groups + [last_three])
+    return f"₹{amount}"
 
 
 def show_chart(figure) -> None:
@@ -118,29 +127,29 @@ st.markdown(
     html, body, [class*="css"] { font-family:'DM Sans',sans-serif; }
     .stApp { background:var(--paper); color:var(--ink); }
     [data-testid="stHeader"] { background:rgba(243,245,249,.92); }
-    .block-container { max-width:1500px; padding:1.7rem 2.5rem 3rem; }
+    .block-container { max-width:1500px; padding:2.6rem 2.5rem 3rem; }
     [data-testid="stSidebar"] { background:var(--navy); border-right:1px solid #25324a; }
     [data-testid="stSidebar"] * { color:#eef2fa !important; }
     [data-testid="stSidebar"] [data-baseweb="select"] div { color:#18243a !important; }
     [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p { color:#aebbd0 !important; font-size:12px; }
     [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color:#fff !important; }
-    .brandline { display:flex; align-items:center; gap:10px; margin:0 0 18px; color:#738099; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
-    .brandmark { display:inline-flex; width:30px; height:30px; border-radius:9px; align-items:center; justify-content:center; background:var(--lime); color:#17233b; font-weight:900; font-size:16px; }
-    .hero { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; padding:30px 34px; border-radius:20px; color:#fff; background:radial-gradient(circle at 85% 10%,rgba(101,88,217,.45),transparent 27%),linear-gradient(120deg,#101a2c,#1d2c49 72%,#29365c); box-shadow:0 16px 38px rgba(16,26,44,.12); margin-bottom:22px; position:relative; overflow:hidden; }
+    .brandline { display:flex; align-items:center; gap:10px; min-height:34px; margin:0 0 13px; padding-top:2px; color:#738099; font-size:10px; font-weight:800; letter-spacing:2px; text-transform:uppercase; line-height:1.4; }
+    .brandmark { display:inline-flex; flex:0 0 30px; width:30px; height:30px; border-radius:9px; align-items:center; justify-content:center; background:var(--lime); color:#17233b; font-weight:900; font-size:16px; }
+    .hero { display:flex; justify-content:space-between; align-items:center; gap:20px; min-height:190px; padding:25px 30px; border-radius:18px; color:#fff; background:radial-gradient(circle at 85% 10%,rgba(101,88,217,.45),transparent 27%),linear-gradient(120deg,#101a2c,#1d2c49 72%,#29365c); box-shadow:0 12px 30px rgba(16,26,44,.10); margin-bottom:18px; position:relative; overflow:hidden; }
     .hero:after { content:''; position:absolute; width:250px; height:250px; border:1px solid rgba(200,241,105,.22); border-radius:50%; right:11%; top:-155px; box-shadow:0 0 0 30px rgba(200,241,105,.035),0 0 0 62px rgba(200,241,105,.025); }
-    .hero-kicker { color:var(--lime); font-size:10px; font-weight:700; letter-spacing:2.2px; text-transform:uppercase; margin-bottom:10px; }
-    .hero h1 { color:#fff; font:800 clamp(28px,3vw,40px)/1.12 'Manrope',sans-serif; letter-spacing:-1.3px; margin:0 0 9px; }
-    .hero p { color:#c1cad9; font-size:13px; max-width:650px; margin:0; }
+    .hero-kicker { color:var(--lime); font-size:10px; font-weight:800; letter-spacing:2px; text-transform:uppercase; margin-bottom:9px; }
+    .hero h1 { color:#fff; font:800 clamp(27px,2.7vw,36px)/1.12 'Manrope',sans-serif; letter-spacing:-1.2px; margin:0 0 9px; }
+    .hero p { color:#c1cad9; font-size:12px; line-height:1.55; max-width:650px; margin:0; }
     .hero-side { position:relative; z-index:1; min-width:155px; text-align:right; }
     .hero-side strong { display:block; color:var(--lime); font:800 23px 'Manrope',sans-serif; }
     .hero-side span { color:#aebbd0; font-size:10px; letter-spacing:1px; text-transform:uppercase; }
-    .section-label { color:#8792a5; font-size:10px; font-weight:700; letter-spacing:1.7px; text-transform:uppercase; margin:8px 0 12px; }
-    div[data-testid="stMetric"] { background:#fff; border:1px solid var(--line); border-radius:15px; padding:17px 19px; box-shadow:0 5px 18px rgba(22,34,57,.035); min-height:105px; }
+    .section-label { color:#8792a5; font-size:10px; font-weight:800; letter-spacing:1.7px; text-transform:uppercase; margin:7px 0 10px; }
+    div[data-testid="stMetric"] { background:#fff; border:1px solid var(--line); border-radius:13px; padding:13px 16px; box-shadow:0 4px 14px rgba(22,34,57,.03); min-height:88px; }
     div[data-testid="stMetricLabel"] { color:#7d899c; font-size:11px; font-weight:700; }
     div[data-testid="stMetricValue"] { color:var(--navy); font:800 clamp(21px,2vw,28px) 'Manrope',sans-serif; }
-    div[data-testid="stTabs"] { margin-top:12px; }
-    div[data-testid="stTabs"] button { font-weight:700; color:#7c879a; padding:12px 18px; }
-    div[data-testid="stTabs"] button[aria-selected="true"] { color:#5145c5; border-bottom:3px solid #6558d9; }
+    div[data-testid="stTabs"] { margin-top:8px; }
+    div[data-testid="stTabs"] button { font-weight:700; color:#7c879a; padding:10px 16px; }
+    div[data-testid="stTabs"] button[aria-selected="true"] { color:#17233b; border-bottom:3px solid #9bc94b; }
     div[data-testid="stPlotlyChart"], div[data-testid="stDataFrame"] { background:#fff; border:1px solid var(--line); border-radius:16px; padding:10px; box-shadow:0 5px 18px rgba(22,34,57,.035); }
     h2,h3 { color:var(--ink) !important; font-family:'Manrope',sans-serif !important; letter-spacing:-.4px; }
     [data-testid="stExpander"] { background:#fff; border:1px solid var(--line); border-radius:15px; }
@@ -148,7 +157,7 @@ st.markdown(
     .stButton button:hover,.stDownloadButton button:hover { background:var(--violet); color:#fff; border:0; }
     [data-testid="stCaptionContainer"] { color:#8a95a7; font-size:11px; }
     hr { border-color:var(--line); }
-    @media(max-width:800px) { .block-container{padding:1rem 1rem 2rem;} .hero{padding:23px;}.hero-side{display:none;} }
+    @media(max-width:800px) { .block-container{padding:1.5rem 1rem 2rem;} .hero{padding:21px;min-height:165px;}.hero-side{display:none;} .hero h1{font-size:28px;} }
     </style>
     """,
     unsafe_allow_html=True,
